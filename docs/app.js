@@ -1185,10 +1185,10 @@
       return null;
     }
 
-    // underline terms inside root; avoidText: skip a match covering most of this text (front-of-card spoiler guard)
-    function apply(root, G, avoidText) {
+    // underline terms inside root. The front of a card is underlined too, even when the term is the whole prompt:
+    // opening a definition is a deliberate tap, and its source may add to the card.
+    function apply(root, G) {
       if (!root || root.dataset.gl) return; root.dataset.gl = '1';
-      const avoid = avoidText ? avoidText.replace(/[^\p{L}\p{N}]+/gu, '') : '';
       const seen = new Set();
       const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
         acceptNode: (n) => n.nodeValue.trim() && !n.parentElement.closest('.gl, a, button, input, textarea') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT,
@@ -1201,7 +1201,6 @@
           const word = m[2]; const ids = lookup(G, word);
           const start = m.index + m[1].length;
           if (!ids || ids.every(i => seen.has(i))) continue;
-          if (avoid && word.replace(/[^\p{L}\p{N}]+/gu, '').length >= 0.6 * avoid.length) continue;
           ids.forEach(i => seen.add(i));
           frag.append(text.slice(last, start));
           const span = document.createElement('span'); span.className = 'gl'; span.textContent = word;
@@ -1220,7 +1219,7 @@
         const $card = $app.querySelector('#card'); if (!$card) return;
         const g = forDeck($card.dataset.deck); if (!g) return; const G = get(g); if (!G) return;
         const front = $card.querySelector('.front .prompt');
-        if (front) apply(front, G, front.textContent);
+        if (front) apply(front, G);
         else { apply($card.querySelector('.back .q'), G); apply($card.querySelector('.back .a'), G); }
       } else if (state.view === 'browse') {
         const g = forDeck(deck().key); if (!g) return; const G = get(g); if (!G) return;

@@ -1,6 +1,6 @@
 {
  "name": "psych",
- "generatedAt": "2026-11-22T22:40:00+00:00",
+ "generatedAt": "2026-11-26T05:50:49+00:00",
  "terms": [
   {
    "term": "23-hour observation",
@@ -4876,6 +4876,2218 @@
    ],
    "html": "External \"time givers\" — most importantly light, acting through the suprachiasmatic nucleus — that set and reset the body's internal biologic (circadian) rhythms; disruption of zeitgebers is linked to mood episodes in bipolar disorder.",
    "source": "Boyd 7e Ch 8, p.285; Unit 5, 7"
+  },
+  {
+   "term": "12-step program",
+   "names": [
+    "12-step program"
+   ],
+   "html": "peer self-help model built on twelve spiritual, cognitive and behavioral steps, used by AA and NA. It complements treatment rather than replacing it; regular attendance is a sign of recovery.",
+   "source": "Boyd 7e Ch 31, p.1472-1473; Lecture: SUD, slide 29; Unit 13"
+  },
+  {
+   "term": "Abstinence syndrome",
+   "names": [
+    "Abstinence syndrome"
+   ],
+   "html": "the distressing, potentially life-threatening reaction when a person abruptly stops a substance they are physically dependent on. Substitution with a cross-tolerant drug (benzodiazepines for alcohol, methadone for opioids) prevents it.",
+   "source": "ATI ch 26, p.161"
+  },
+  {
+   "term": "Acamprosate (Campral)",
+   "names": [
+    "Acamprosate"
+   ],
+   "html": "glutamate modulator that eases the dysphoria, anxiety and restlessness of early abstinence in alcohol use disorder. Start only after drinking has stopped; 333-666 mg three times a day with meals. Diarrhea is common; check BUN and creatinine and avoid in kidney impairment.",
+   "source": "Boyd 7e Ch 31, p.1424; ATI ch 26, p.162; Unit 13"
+  },
+  {
+   "term": "Acetaldehyde syndrome",
+   "names": [
+    "Acetaldehyde syndrome"
+   ],
+   "html": "reaction when alcohol is taken with disulfiram: flushing, nausea, vomiting, sweating, palpitations and hypotension, which can progress to respiratory depression, seizures and death. Hidden alcohol (mouthwash, cough syrup, aftershave, hand sanitizer) can trigger it for up to 2 weeks after the last dose.",
+   "source": "ATI ch 26, p.162; Boyd 7e Ch 31, p.1424; Unit 13"
+  },
+  {
+   "term": "ADHD (attention-deficit/hyperactivity disorder)",
+   "names": [
+    "ADHD",
+    "attention-deficit/hyperactivity disorder"
+   ],
+   "html": "inattention, hyperactivity and impulsivity present before age 12 and in more than one setting; types are inattentive, hyperactive-impulsive and combined. Impulsivity raises injury risk. Treated with stimulants such as methylphenidate, or with atomoxetine or guanfacine, plus family and cognitive therapy.",
+   "source": "ATI ch 28, p.175; ATI ch 25, p.151"
+  },
+  {
+   "term": "Al-Anon / Nar-Anon",
+   "names": [
+    "Al-Anon",
+    "Nar-Anon"
+   ],
+   "html": "self-help groups for family and friends of a person who misuses alcohol or drugs; Alateen serves teenagers. Nurses refer families here to work on enabling and codependence.",
+   "source": "Boyd 7e Ch 31, p.1470-1471; Saunders Box 67.4; Unit 13"
+  },
+  {
+   "term": "Alcohol withdrawal delirium",
+   "names": [
+    "Alcohol withdrawal delirium"
+   ],
+   "html": "ATI's name for delirium tremens: severe disorientation, hallucinations, severe hypertension and dysrhythmias beginning 2 to 3 days after the last drink. A medical emergency that can progress to death; give withdrawal drugs as prescribed, with seizure precautions, low stimulation and close observation.",
+   "source": "ATI ch 18, p.102; Unit 13"
+  },
+  {
+   "term": "Alprazolam",
+   "names": [
+    "Alprazolam"
+   ],
+   "html": "benzodiazepine (Schedule IV) for short-term GAD and panic disorder. Watch for sedation, anterograde amnesia (withhold) and paradoxical rage; never combine with alcohol or opioids. Taper after regular use because withdrawal can cause seizures; flumazenil reverses toxicity.",
+   "source": "ATI ch 21, p.121-122"
+  },
+  {
+   "term": "Alzheimer's disease / Alzheimer disease (AD)",
+   "names": [
+    "Alzheimer's disease",
+    "Alzheimer disease",
+    "AD"
+   ],
+   "html": "the most common major neurocognitive disorder: a neurodegenerative disease with gradual, irreversible loss of cognitive function. No test confirms it before autopsy, so other causes are ruled out first. Cholinesterase inhibitors and memantine can slow decline.",
+   "source": "ATI ch 17, p.95-98"
+  },
+  {
+   "term": "Amenorrhea",
+   "names": [
+    "Amenorrhea"
+   ],
+   "html": "absence of menstrual periods; a classic finding in anorexia nervosa from low estrogen, LH and FSH. Return of regular periods signals fat and weight restoration.",
+   "source": "Boyd 7e Ch 32, Table 32.1, p.1507-1508, p.1510; Unit 15"
+  },
+  {
+   "term": "Amitriptyline",
+   "names": [
+    "Amitriptyline"
+   ],
+   "html": "prototype tricyclic antidepressant for depression, also neuropathic pain and insomnia. Expect anticholinergic effects, orthostatic hypotension and sedation; give at bedtime. Overdose causes dysrhythmia, seizures, coma and death, so acutely ill clients get no more than a 1-week supply. Contraindicated with seizure disorders.",
+   "source": "ATI ch 22, p.129-130"
+  },
+  {
+   "term": "Anergia",
+   "names": [
+    "Anergia"
+   ],
+   "html": "lack of energy; a common finding in depression and a negative symptom of schizophrenia.",
+   "source": "ATI ch 13, p.76; ATI ch 15, p.85"
+  },
+  {
+   "term": "Anterograde amnesia",
+   "names": [
+    "Anterograde amnesia"
+   ],
+   "html": "trouble recalling events that happen after a dose; a benzodiazepine adverse effect, so withhold the drug and notify the provider. Club drugs can also cause it.",
+   "source": "ATI ch 21, p.121; Lecture: SUD, slide 18"
+  },
+  {
+   "term": "Anticholinergic effects",
+   "names": [
+    "Anticholinergic effects"
+   ],
+   "html": "dry mouth, blurred vision, photophobia, urinary hesitancy or retention, constipation and tachycardia from TCAs, low-potency antipsychotics and similar drugs. Teach sugarless gum, sips of water, sunglasses, fiber, 2 to 3 L of fluid a day, and voiding before the dose.",
+   "source": "ATI ch 22, p.129; ATI ch 24, p.143-146"
+  },
+  {
+   "term": "Antisocial personality disorder (ASPD)",
+   "names": [
+    "Antisocial personality disorder",
+    "ASPD"
+   ],
+   "html": "Cluster B disorder of persistent disregard for others' rights: deceit, impulsivity, aggression, irresponsibility and lack of remorse, in a person 18 or older with conduct disorder before 15. Staff and patient safety come first; set firm limits applied the same way by all staff, with no bargaining, lecturing or arguing.",
+   "source": "Lecture: PD/ICD, slides 10-12; Boyd 7e Ch 30, p.1361-1375; Unit 14"
+  },
+  {
+   "term": "Aripiprazole",
+   "names": [
+    "Aripiprazole"
+   ],
+   "html": "third-generation antipsychotic that stabilizes dopamine as a partial agonist; treats positive and negative symptoms and bipolar disorder. Low risk of EPS, weight gain, diabetes and dyslipidemia. A monthly long-acting injection is available; fluconazole raises and phenytoin lowers its level.",
+   "source": "ATI ch 24, p.147-148"
+  },
+  {
+   "term": "Asenapine",
+   "names": [
+    "Asenapine"
+   ],
+   "html": "second-generation antipsychotic given as a sublingual tablet: do not swallow it, and no food or drink for 10 minutes after. Watch for drowsiness, prolonged QT and temporary mouth numbness.",
+   "source": "ATI ch 24, p.147"
+  },
+  {
+   "term": "Assertive community treatment (ACT)",
+   "names": [
+    "Assertive community treatment",
+    "ACT"
+   ],
+   "html": "an interprofessional team gives intensive case management and treatment in the community to clients with severe mental illness who do not adhere to traditional treatment; the team goes to the client.",
+   "source": "ATI ch 6, p.40; ATI ch 15, p.87"
+  },
+  {
+   "term": "Assertiveness training",
+   "names": [
+    "Assertiveness training"
+   ],
+   "html": "teaches the client to express feelings and solve problems directly and without aggression, which lowers stress. Used for dependent and histrionic personality disorders.",
+   "source": "ATI ch 9, p.56; ATI ch 7, p.46; ATI ch 16, p.92; Boyd 7e Ch 30, p.1384, p.1386; Unit 14"
+  },
+  {
+   "term": "Atomoxetine",
+   "names": [
+    "Atomoxetine"
+   ],
+   "html": "nonstimulant ADHD drug that blocks norepinephrine reuptake. Monitor growth and mood: it can raise suicidal ideation in youth, and yellow skin or abdominal pain signals liver injury. Full effect takes up to 6 weeks; avoid with MAOIs and angle-closure glaucoma.",
+   "source": "ATI ch 25, p.152-153"
+  },
+  {
+   "term": "AUDIT",
+   "names": [
+    "AUDIT"
+   ],
+   "html": "ten-item World Health Organization screening questionnaire for alcohol use, used with CAGE so that every patient is screened.",
+   "source": "Boyd 7e Ch 31, p.1416-1417; Unit 13"
+  },
+  {
+   "term": "Autism spectrum disorder",
+   "names": [
+    "Autism spectrum disorder"
+   ],
+   "html": "neurodevelopmental disorder present from early childhood and more common in boys: poor eye contact, repetitive actions, strict routines, delayed language and cognition, often with sensory, sleep or feeding problems or epilepsy. Nursing gives structure, short concrete communication and advance notice of changes.",
+   "source": "ATI ch 28, p.175"
+  },
+  {
+   "term": "Autocratic leadership",
+   "names": [
+    "Autocratic leadership"
+   ],
+   "html": "group leadership style in which the leader fully controls direction and structure and members make no decisions.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Automatic obedience",
+   "names": [
+    "Automatic obedience"
+   ],
+   "html": "robot-like compliance with requests; a catatonic behavior seen in psychotic disorders.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Aversion therapy",
+   "names": [
+    "Aversion therapy"
+   ],
+   "html": "behavioral technique that pairs a maladaptive behavior with an unpleasant stimulus, such as a bitter taste, to change it. Used for alcohol use disorder (disulfiram), violence, self-mutilation and thumb-sucking; those giving it need ongoing supervision.",
+   "source": "ATI ch 7, p.46; ATI ch 26, p.162"
+  },
+  {
+   "term": "Avoidant personality disorder (AVPD)",
+   "names": [
+    "Avoidant personality disorder",
+    "AVPD"
+   ],
+   "html": "Cluster C disorder of social avoidance driven by fear of rejection and feelings of inadequacy; hypersensitive to criticism yet wants relationships. Nursing builds trust slowly, avoids criticism, points out past successes and screens for depression and suicide.",
+   "source": "Lecture: PD/ICD, slide 15; Boyd 7e Ch 30, p.1382-1384; Unit 14"
+  },
+  {
+   "term": "Behavioral contract",
+   "names": [
+    "Behavioral contract"
+   ],
+   "html": "written agreement that spells out expected behavior, a contact person and consequences, serving as the treatment plan. Used in BPD and eating disorders, where rewards for completed meals work better than penalties. It is not a no-suicide contract.",
+   "source": "Syllabus p.156; ATI ch 19, p.109, p.111; Unit 14"
+  },
+  {
+   "term": "Benzodiazepine",
+   "names": [
+    "Benzodiazepine"
+   ],
+   "html": "CNS depressant that enhances GABA; used for anxiety, alcohol withdrawal, seizures and agitation. Overdose causes respiratory depression, worse with alcohol or opioids; abrupt withdrawal can cause seizures and death, so taper. Flumazenil reverses toxicity. Avoid for anxiety in BPD.",
+   "source": "ATI ch 21, p.121-122; Boyd 7e Ch 31, p.1415-1416; Lecture: PD/ICD, slide 9; Unit 13"
+  },
+  {
+   "term": "Benztropine",
+   "names": [
+    "Benztropine"
+   ],
+   "html": "antiparkinsonian drug for early EPS: given IM or IV for acute dystonia and orally for pseudoparkinsonism. It does not treat tardive dyskinesia.",
+   "source": "ATI ch 24, p.144-145"
+  },
+  {
+   "term": "Bereavement exclusion",
+   "names": [
+    "Bereavement exclusion"
+   ],
+   "html": "former rule that depression beginning within 2 months of a major loss was not diagnosed as MDD; it was removed so treatment is not delayed.",
+   "source": "ATI ch 13, p.75; ATI ch 27, p.169"
+  },
+  {
+   "term": "Biofeedback",
+   "names": [
+    "Biofeedback"
+   ],
+   "html": "a trained professional uses a sensitive device to help the client gain voluntary control over autonomic functions such as heart rate and blood pressure.",
+   "source": "ATI ch 9, p.56"
+  },
+  {
+   "term": "Biosocial theory (Linehan)",
+   "names": [
+    "Biosocial theory"
+   ],
+   "html": "explains borderline personality disorder as emotional vulnerability combined with an invalidating environment; the basis of DBT.",
+   "source": "Boyd 7e Ch 30, p.1327-1328; Lecture: PD/ICD, slide 7; Unit 14"
+  },
+  {
+   "term": "Blood alcohol level (BAL) / BAC",
+   "names": [
+    "Blood alcohol level",
+    "BAL",
+    "BAC"
+   ],
+   "html": "amount of alcohol in the blood. Boyd: 0.30 stupor, 0.40 coma, 0.50 respiratory failure and death (ATI: 0.08% is legal intoxication; death possible above about 0.4%). Tolerant drinkers can look sober at high levels.",
+   "source": "Boyd 7e Ch 31, Table 31.2, p.1417; ATI ch 18, p.102; Lecture: SUD, slide 6; Unit 13"
+  },
+  {
+   "term": "Blurred boundaries",
+   "names": [
+    "Blurred boundaries"
+   ],
+   "html": "the nurse-client relationship starts to meet the nurse's needs or turns social instead of therapeutic; reflect on boundaries and seek supervision.",
+   "source": "ATI ch 5, p.34"
+  },
+  {
+   "term": "Borderline personality disorder (BPD)",
+   "names": [
+    "Borderline personality disorder",
+    "BPD"
+   ],
+   "html": "Cluster B disorder of unstable relationships, self-image and mood with marked impulsivity: frantic fear of abandonment, splitting, self-harm and suicidal behavior, chronic emptiness and intense anger. Safety first; keep staff and boundaries consistent and use a written safety plan. DBT is the central treatment.",
+   "source": "Lecture: PD/ICD, slides 6-9; Boyd 7e Ch 30, p.1319-1359; Unit 14"
+  },
+  {
+   "term": "Bowlby's stages of grief / Bowlby",
+   "names": [
+    "Bowlby's stages of grief",
+    "Bowlby"
+   ],
+   "html": "four stages: numbness or protest, disequilibrium, disorganization and despair, then reorganization. They can be seen in children as young as 6 months.",
+   "source": "ATI ch 27, p.169"
+  },
+  {
+   "term": "Brief psychotic disorder",
+   "names": [
+    "Brief psychotic disorder"
+   ],
+   "html": "psychotic symptoms lasting 1 day to 1 month.",
+   "source": "ATI ch 15, p.85"
+  },
+  {
+   "term": "Bruxism",
+   "names": [
+    "Bruxism"
+   ],
+   "html": "grinding or clenching the teeth, usually in sleep; an SSRI adverse effect. Use a night mouth guard and report it; the provider may switch class or add low-dose buspirone.",
+   "source": "ATI ch 21, p.124"
+  },
+  {
+   "term": "Buprenorphine (Subutex)",
+   "names": [
+    "Buprenorphine"
+   ],
+   "html": "partial opioid agonist (Schedule III) for opioid withdrawal and maintenance; it can be started during withdrawal and reduces craving. Given sublingually or as a buccal film, and a primary care provider can prescribe it. Buprenorphine alone is the preferred product in pregnancy.",
+   "source": "Boyd 7e Ch 31, p.1445; Lecture: SUD, slide 15; ATI ch 26, p.162; Unit 13"
+  },
+  {
+   "term": "Buprenorphine/naloxone (Suboxone)",
+   "names": [
+    "Buprenorphine/naloxone"
+   ],
+   "html": "partial opioid agonist combined with an opioid antagonist for office-based opioid detox and maintenance, as a sublingual tablet or buccal film. The lecture and Boyd say the naloxone protects against overdose if opioids are misused; in practice it deters injecting. Use buprenorphine alone in pregnancy.",
+   "source": "Lecture: SUD, slide 15; Boyd 7e Ch 31, p.1445; general knowledge; Unit 13"
+  },
+  {
+   "term": "Bupropion",
+   "names": [
+    "Bupropion"
+   ],
+   "html": "atypical antidepressant that inhibits dopamine uptake; used for depression, seasonal depression and smoking cessation, and when SSRI sexual effects are a problem. It lowers the seizure threshold, so it is contraindicated in seizure disorders, anorexia and bulimia, and with MAOIs. Full effect takes 2 to 3 months.",
+   "source": "ATI ch 22, p.133-134; ATI ch 26, p.163; Townsend ch 24; Unit 15"
+  },
+  {
+   "term": "Buspirone",
+   "names": [
+    "Buspirone"
+   ],
+   "html": "nonsedating anxiolytic for GAD with no misuse or dependence risk. Take it on a schedule, not PRN: about 1 week to start working and several weeks for full effect. Avoid grapefruit juice and MAOIs (or within 14 days of one). The safer anxiolytic in BPD.",
+   "source": "ATI ch 21, p.122-123; Lecture: PD/ICD, slide 9; Unit 14"
+  },
+  {
+   "term": "CAGE",
+   "names": [
+    "CAGE"
+   ],
+   "html": "four-question alcohol screen: Cut down, Annoyed, Guilty, Eye-opener. Also recommended for older adults, whose substance of choice is usually alcohol.",
+   "source": "Boyd 7e Ch 31, p.1416-1417; Boyd 7e Ch 38, p.1852; Unit 13"
+  },
+  {
+   "term": "Cannabinoid hyperemesis syndrome (CHS)",
+   "names": [
+    "Cannabinoid hyperemesis syndrome",
+    "CHS"
+   ],
+   "html": "complication of long-term, heavy cannabis use: cycles of severe nausea, repeated vomiting and abdominal pain that the patient relieves with hot showers or baths. Give IV fluids, electrolytes and antiemetics as ordered; stopping cannabis is the cure. Risks are dehydration, electrolyte loss and kidney injury.",
+   "source": "general knowledge; Unit 13"
+  },
+  {
+   "term": "Cannabis",
+   "names": [
+    "Cannabis"
+   ],
+   "html": "THC-containing drug; about 30% of users develop a use disorder, with 4-7 times the risk when use starts before 18. THC is stored in fat for weeks, so urine screens stay positive 7-10 days after casual use and 2-4 weeks after heavy use (lecture: 4-6 weeks). No antidote and no approved drug for the disorder.",
+   "source": "Syllabus; Lecture: SUD, slide 12; general knowledge; Unit 13"
+  },
+  {
+   "term": "Carbamazepine",
+   "names": [
+    "Carbamazepine"
+   ],
+   "html": "antiepileptic mood stabilizer, useful in mixed mania and rapid cycling and as an alcohol-withdrawal adjunct that lowers seizure risk. Level 4 to 12 mcg/mL; check CBC, platelets and sodium. Withhold for a Stevens-Johnson rash; avoid grapefruit juice; it weakens oral contraceptives and warfarin.",
+   "source": "ATI ch 23, p.139-140; ATI ch 26, p.161"
+  },
+  {
+   "term": "Catalepsy",
+   "names": [
+    "Catalepsy"
+   ],
+   "html": "muscular rigidity so severe that the limbs stay where they are placed; a catatonic sign.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Catastrophizing",
+   "names": [
+    "Catastrophizing"
+   ],
+   "html": "cognitive distortion that expects disaster, as in \"My life is over if I gain weight.\"",
+   "source": "ATI ch 19, p.108; Boyd 7e Ch 30, p.1353-1355"
+  },
+  {
+   "term": "CHEAT",
+   "names": [
+    "CHEAT"
+   ],
+   "html": "child version of the Eating Attitudes Test, used to screen children for eating disorders.",
+   "source": "Lecture: Eating Disorders, slide 7; Boyd 7e Ch 32, p.1511; Unit 15"
+  },
+  {
+   "term": "Chlordiazepoxide",
+   "names": [
+    "Chlordiazepoxide"
+   ],
+   "html": "long-acting benzodiazepine used as substitution therapy for alcohol withdrawal, around the clock or PRN as guided by CIWA-Ar; its long half-life gives the smoothest taper. Monitor vital signs and neuro status, keep seizure precautions, and use short term only.",
+   "source": "Lecture: SUD, slide 7; ATI ch 26, p.161; Unit 13"
+  },
+  {
+   "term": "Chlorpromazine",
+   "names": [
+    "Chlorpromazine"
+   ],
+   "html": "low-potency first-generation antipsychotic for psychosis, mania, nausea and agitation: high sedation and anticholinergic effects, low EPS. Get a baseline ECG and potassium; stop it if WBC falls below 3,000; teach sunscreen. Contraindicated in older adults with dementia. Also treats stimulant-induced hallucinations.",
+   "source": "ATI ch 24, p.143-146; ATI ch 25, p.151"
+  },
+  {
+   "term": "Citalopram",
+   "names": [
+    "Citalopram"
+   ],
+   "html": "SSRI for depression and for panic disorder, OCD, GAD, PTSD and social anxiety disorder. Usual SSRI cautions: serotonin syndrome, bleeding risk, early suicidal thoughts, and no abrupt stop.",
+   "source": "ATI ch 21, p.121, p.123-124; ATI ch 22, p.130"
+  },
+  {
+   "term": "Clomipramine",
+   "names": [
+    "Clomipramine"
+   ],
+   "html": "tricyclic antidepressant ATI lists for anxiety and trauma disorders and for anxiety in children. Shares TCA cautions: anticholinergic effects, orthostasis and lethal overdose.",
+   "source": "ATI ch 21, p.121; ATI ch 25, p.153"
+  },
+  {
+   "term": "Clonidine",
+   "names": [
+    "Clonidine"
+   ],
+   "html": "central alpha-2 agonist that eases the autonomic symptoms of opioid withdrawal (sweating, nausea, diarrhea, runny nose, goose bumps) but not craving; also an alcohol-withdrawal adjunct and an ADHD drug. Monitor BP and HR, teach about drowsiness and dry mouth, and taper to avoid rebound hypertension.",
+   "source": "ATI ch 26, p.161-162; ATI ch 25, p.155; Unit 13"
+  },
+  {
+   "term": "Closed-ended question",
+   "names": [
+    "Closed-ended question"
+   ],
+   "html": "question that asks for specific facts or a yes or no answer. Useful sparingly early in an interview; repeated use blocks communication.",
+   "source": "ATI ch 3, p.25"
+  },
+  {
+   "term": "Clozapine",
+   "names": [
+    "Clozapine"
+   ],
+   "html": "first atypical antipsychotic, not first-line because it can cause fatal agranulocytosis, usually in the first 6 months. Monitor WBC per protocol (weekly, biweekly, then monthly) and report fever, sore throat or mouth sores. High risk of weight gain, diabetes and dyslipidemia; hypersalivation and strong anticholinergic effects.",
+   "source": "ATI ch 24, p.147-148"
+  },
+  {
+   "term": "Co-occurring disorders (COD) / Dual diagnosis",
+   "names": [
+    "Co-occurring disorders",
+    "COD",
+    "Dual diagnosis"
+   ],
+   "html": "a mental disorder plus a substance use disorder in the same person; about half of patients with a mental disorder have an SUD. Treat both at the same time with a team approach; stages are engagement, motivation, active treatment and relapse prevention.",
+   "source": "Lecture: SUD, slide 25; Boyd 7e Ch 42, p.2037-2038; ATI ch 18, p.104; Unit 13"
+  },
+  {
+   "term": "Cocaine",
+   "names": [
+    "Cocaine"
+   ],
+   "html": "stimulant with a 10-20 minute rush: euphoria, tachycardia, hypertension, dilated pupils and rising temperature. Overdose brings seizures, arrhythmia, MI, stroke and hyperthermia. The crash includes 12-18 hours of sleep, depression and suicide risk. No antidote and no approved medication.",
+   "source": "Boyd 7e Ch 31, p.1427-1429; Lecture: SUD, slide 9; Unit 13"
+  },
+  {
+   "term": "Community meeting",
+   "names": [
+    "Community meeting"
+   ],
+   "html": "regular milieu meeting of clients and nursing staff, sometimes client-led, about unit goals, shared problems, activities, discharges and new clients; not a place for individual treatment plans.",
+   "source": "ATI ch 5, p.33"
+  },
+  {
+   "term": "Conduct disorder",
+   "names": [
+    "Conduct disorder"
+   ],
+   "html": "childhood pattern of violating others' rights and social rules: aggression to people or animals, property destruction, lying, theft and serious rule-breaking, with little remorse. Childhood onset is before age 10. Conduct disorder before 15 is required to diagnose ASPD in an adult.",
+   "source": "ATI ch 28, p.174-175; Lecture: PD/ICD, slide 10; Unit 14"
+  },
+  {
+   "term": "Contingency management",
+   "names": [
+    "Contingency management"
+   ],
+   "html": "behavioral treatment that rewards staying drug-free; the best-evidence treatment for cocaine and methamphetamine use, which have no approved medication.",
+   "source": "Lecture: SUD, slides 8-9; general knowledge; Unit 13"
+  },
+  {
+   "term": "Crash (stimulant withdrawal)",
+   "names": [
+    "Crash"
+   ],
+   "html": "the let-down after cocaine or amphetamines: long sleep (12-18 hours), anergia, depression, anhedonia, hunger and craving. Not medically fatal, but suicidal thinking makes a suicide assessment necessary.",
+   "source": "Boyd 7e Ch 31, p.1428-1429; ATI ch 18, p.103; Unit 13"
+  },
+  {
+   "term": "Critical Incident Stress Debriefing (CISD)",
+   "names": [
+    "Critical Incident Stress Debriefing",
+    "CISD"
+   ],
+   "html": "structured group debriefing, led by a facilitator, for people exposed to a traumatic event, such as staff after client violence or rescue workers after a disaster. ATI classes it as tertiary intervention with 7 steps.",
+   "source": "ATI ch 29, p.182; ATI ch 32, p.195"
+  },
+  {
+   "term": "Dantrolene",
+   "names": [
+    "Dantrolene"
+   ],
+   "html": "muscle relaxant given, like bromocriptine, for neuroleptic malignant syndrome, along with stopping the antipsychotic, cooling, fluids and ICU care.",
+   "source": "ATI ch 24, p.145"
+  },
+  {
+   "term": "Decorticate posturing / Decerebrate posturing",
+   "names": [
+    "Decorticate posturing",
+    "Decerebrate posturing"
+   ],
+   "html": "abnormal postures in a comatose client. Decorticate: flexion and internal rotation of the arm joints and legs. Decerebrate: neck and elbow extension with wrist and finger flexion.",
+   "source": "ATI ch 1, p.11"
+  },
+  {
+   "term": "Delusional disorder",
+   "names": [
+    "Delusional disorder"
+   ],
+   "html": "delusional thinking for at least 1 month without marked impairment of self-care or relationships.",
+   "source": "ATI ch 15, p.85"
+  },
+  {
+   "term": "Democratic leadership",
+   "names": [
+    "Democratic leadership"
+   ],
+   "html": "group leadership style in which the leader asks for suggestions and supports member interaction and shared decisions.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Dependent personality disorder (DPD)",
+   "names": [
+    "Dependent personality disorder",
+    "DPD"
+   ],
+   "html": "Cluster C disorder of excessive need to be cared for: clinging, submissive, unable to decide without reassurance, and urgently seeking a new relationship when one ends. The nurse resists deciding for the patient, supports small decisions, teaches assertiveness and watches for countertransference.",
+   "source": "Lecture: PD/ICD, slide 16; Boyd 7e Ch 30, p.1384-1386; Unit 14"
+  },
+  {
+   "term": "Designer (club) drugs",
+   "names": [
+    "Designer drugs",
+    "club drugs"
+   ],
+   "html": "drugs such as ecstasy that combine substances from different classes, so intoxication and withdrawal are unpredictable; newer ones include synthetic cathinones (\"bath salts\"), K2 and nitazenes. Club drugs can cause anterograde amnesia.",
+   "source": "ATI ch 18, p.102; Lecture: SUD, slides 18, 21; Unit 13"
+  },
+  {
+   "term": "Desipramine",
+   "names": [
+    "Desipramine"
+   ],
+   "html": "TCA used in children and adolescents for depression, ADHD, anxiety disorders and OCD. Get a baseline ECG and check BP with the first dose; irregular pulse, confusion or seizures mean toxicity, while dry mouth is expected. Give at bedtime; lethal in overdose; do not stop suddenly.",
+   "source": "ATI ch 25, p.153-154"
+  },
+  {
+   "term": "Desvenlafaxine",
+   "names": [
+    "Desvenlafaxine"
+   ],
+   "html": "SNRI related to venlafaxine; monitor BP, weight and, in older adults, sodium, and never stop it abruptly.",
+   "source": "ATI ch 22, p.132; ATI ch 21, p.124"
+  },
+  {
+   "term": "Diabulimia",
+   "names": [
+    "Diabulimia"
+   ],
+   "html": "not a DSM diagnosis: a person with type 1 diabetes deliberately cuts insulin to lose weight, risking DKA.",
+   "source": "Lecture: Eating Disorders, slide 2; Unit 15"
+  },
+  {
+   "term": "Diazepam",
+   "names": [
+    "Diazepam"
+   ],
+   "html": "long-acting benzodiazepine for anxiety, alcohol withdrawal, seizures and muscle spasm; IV doses can cause respiratory depression and severe hypotension. Stop it before ECT because it blocks the seizure. Also treats stimulant-toxicity seizures; flumazenil reverses toxicity.",
+   "source": "ATI ch 21, p.121; ATI ch 26, p.161; ATI ch 10, p.59; ATI ch 25, p.151"
+  },
+  {
+   "term": "Discontinuation syndrome",
+   "names": [
+    "Discontinuation syndrome"
+   ],
+   "html": "nausea, dizziness, sensory disturbances, anxiety, tremor, insomnia and irritability when an SSRI or SNRI is stopped abruptly; prevent it by tapering.",
+   "source": "ATI ch 21, p.124; ATI ch 25, p.157"
+  },
+  {
+   "term": "Disenfranchised grief",
+   "names": [
+    "Disenfranchised grief"
+   ],
+   "html": "grief for a loss that cannot be shared openly or is not socially accepted, such as after a suicide or abortion.",
+   "source": "ATI ch 27, p.170"
+  },
+  {
+   "term": "Disulfiram (Antabuse)",
+   "names": [
+    "Disulfiram"
+   ],
+   "html": "aldehyde dehydrogenase blocker used as aversion therapy for a motivated, abstinent patient with alcohol use disorder; informed consent is required. First dose at least 12 hours after the last drink; check LFTs. Any alcohol, including hidden sources, causes acetaldehyde syndrome for up to 2 weeks after stopping. It does not reduce craving.",
+   "source": "Lecture: SUD, slide 7; Boyd 7e Ch 31, p.1424; ATI ch 26, p.162; Unit 13"
+  },
+  {
+   "term": "Donepezil",
+   "names": [
+    "Donepezil"
+   ],
+   "html": "cholinesterase inhibitor that slows decline in mild to moderate Alzheimer's disease; given once daily at bedtime. Watch for nausea, diarrhea, bradycardia and syncope; avoid NSAIDs and anticholinergic drugs, use caution in asthma or COPD, and taper rather than stop abruptly.",
+   "source": "ATI ch 17, p.97"
+  },
+  {
+   "term": "Dream analysis",
+   "names": [
+    "Dream analysis"
+   ],
+   "html": "psychoanalytic technique based on Freud's belief that dreams play out unconscious urges and impulses.",
+   "source": "ATI ch 7, p.45"
+  },
+  {
+   "term": "Duloxetine",
+   "names": [
+    "Duloxetine"
+   ],
+   "html": "SNRI for depression and anxiety; monitor BP, weight and sodium in older adults. Avoid in liver disease or heavy alcohol use, and never stop it abruptly.",
+   "source": "ATI ch 22, p.132; ATI ch 21, p.124"
+  },
+  {
+   "term": "Economic abuse",
+   "names": [
+    "Economic abuse"
+   ],
+   "html": "failing to provide for a vulnerable person's needs when funds are available, such as letting utilities be cut off.",
+   "source": "ATI ch 32, p.194"
+  },
+  {
+   "term": "Egodystonic / Ego-dystonic",
+   "names": [
+    "Egodystonic",
+    "Ego-dystonic"
+   ],
+   "html": "describes a thought or behavior the person sees as unwanted and distressing, such as OCD obsessions.",
+   "source": "Pearson ch 8; Lecture: PD/ICD, slide 17; Unit 14"
+  },
+  {
+   "term": "Egosyntonic / Ego-syntonic",
+   "names": [
+    "Egosyntonic",
+    "Ego-syntonic"
+   ],
+   "html": "describes a pattern the person sees as acceptable rather than a problem. Most personality disorders, including OCPD, are egosyntonic, which is why patients resist treatment.",
+   "source": "Pearson ch 8; Unit 14"
+  },
+  {
+   "term": "Elopement",
+   "names": [
+    "Elopement"
+   ],
+   "html": "a client leaving the facility without permission; the milieu is set up to deter it.",
+   "source": "ATI ch 5, p.34"
+  },
+  {
+   "term": "EMDR (eye movement desensitization and reprocessing)",
+   "names": [
+    "EMDR",
+    "eye movement desensitization and reprocessing"
+   ],
+   "html": "trauma therapy in which a trained therapist uses rapid eye movements during desensitization in a multiphase process. Avoid with active suicidal ideation, psychosis, severe dissociation, detached retina or glaucoma, or unstable substance use.",
+   "source": "ATI ch 12, p.71"
+  },
+  {
+   "term": "Emotional reasoning",
+   "names": [
+    "Emotional reasoning"
+   ],
+   "html": "cognitive distortion that treats a feeling as proof, as in \"I know I look bad because I feel bloated.\"",
+   "source": "ATI ch 19, p.108"
+  },
+  {
+   "term": "Enabling",
+   "names": [
+    "Enabling"
+   ],
+   "html": "shielding a person who misuses substances from the consequences (excuses, calling in sick, paying debts, rescuing), which reinforces the use; the core of codependence. Teach families to set boundaries and allow natural consequences. Staff enable by accepting rationalizations or giving extra PRNs.",
+   "source": "Boyd 7e Ch 31, p.1460-1461; Saunders ch 67; ATI ch 18, p.104; Unit 13"
+  },
+  {
+   "term": "Engel's stages of grief / Engel",
+   "names": [
+    "Engel's stages of grief",
+    "Engel"
+   ],
+   "html": "five stages: shock and disbelief, developing awareness (within hours), restitution through rituals such as a funeral, resolution of the loss over about 12 months, and recovery.",
+   "source": "ATI ch 27, p.169"
+  },
+  {
+   "term": "Escitalopram",
+   "names": [
+    "Escitalopram"
+   ],
+   "html": "SSRI for GAD, OCD, panic disorder, PTSD and social anxiety disorder, also used for IED in youth; usual SSRI cautions apply.",
+   "source": "ATI ch 21, p.121, p.123-124; ATI ch 28, p.177"
+  },
+  {
+   "term": "Family-based therapy",
+   "names": [
+    "Family-based therapy"
+   ],
+   "html": "treatment that involves caregivers in the adolescent's recovery; the preferred therapy for anorexia nervosa in adolescents, and it can begin while the patient is still hospitalized.",
+   "source": "Lecture: Eating Disorders, slide 11; Boyd 7e Ch 32, p.1507; Unit 15"
+  },
+  {
+   "term": "Fear of abandonment",
+   "names": [
+    "Fear of abandonment"
+   ],
+   "html": "frantic efforts to avoid real or imagined abandonment, the first DSM criterion for borderline personality disorder. ATI's answer key and one lecture graphic attach it to avoidant PD; learn it as borderline. Avoidant fears rejection; dependent fears being left alone.",
+   "source": "Syllabus p.154-155; Lecture: PD/ICD, slide 8; Boyd 7e Ch 30, p.1319; ATI ch 16, p.91; Unit 14"
+  },
+  {
+   "term": "Fentanyl",
+   "names": [
+    "Fentanyl"
+   ],
+   "html": "synthetic opioid 50-100 times more potent than morphine that contaminates other drugs, so any pill or powder can cause an overdose. Naloxone reverses it, but naloxone lasts only 30-81 minutes, so repeat doses are often needed.",
+   "source": "Lecture: SUD, slide 14; Boyd 7e Ch 31, p.1441; Unit 13"
+  },
+  {
+   "term": "Fetal alcohol syndrome (FAS)",
+   "names": [
+    "Fetal alcohol syndrome",
+    "FAS"
+   ],
+   "html": "lasting harm to a child from alcohol use during pregnancy; part of pregnancy teaching for any patient who drinks.",
+   "source": "Lecture: SUD, slides 12, 24; Unit 13"
+  },
+  {
+   "term": "Fidelity",
+   "names": [
+    "Fidelity"
+   ],
+   "html": "ethical principle of loyalty and faithfulness to the client and to one's duty.",
+   "source": "ATI ch 2, p.17"
+  },
+  {
+   "term": "First-generation antipsychotic / Conventional antipsychotic",
+   "names": [
+    "First-generation antipsychotic",
+    "Conventional antipsychotic"
+   ],
+   "html": "antipsychotic that blocks dopamine D2 (plus acetylcholine, histamine and norepinephrine) receptors and mainly controls positive symptoms: chlorpromazine (low potency), loxapine and perphenazine (medium), haloperidol and fluphenazine (high). High-potency drugs cause the most EPS; low-potency drugs the most sedation and anticholinergic effects.",
+   "source": "ATI ch 24, p.143"
+  },
+  {
+   "term": "Five Senses exercise",
+   "names": [
+    "Five Senses exercise"
+   ],
+   "html": "Linehan's self-soothing skill, taught to patients with BPD as an alternative to self-harm when an urge rises.",
+   "source": "Boyd 7e Ch 30, p.1359; Lecture: PD/ICD, slide 21; Unit 14"
+  },
+  {
+   "term": "Flashback",
+   "names": [
+    "Flashback"
+   ],
+   "html": "dissociative reaction in which a traumatic event feels as if it is happening again, as when a veteran relives combat after a loud noise. Hallucinogens can also cause flashbacks (HPPD).",
+   "source": "ATI ch 12, p.70; ATI ch 18, p.103"
+  },
+  {
+   "term": "Flumazenil",
+   "names": [
+    "Flumazenil"
+   ],
+   "html": "IV benzodiazepine receptor antagonist that reverses sedation and toxicity from a benzodiazepine overdose, on provider order and after airway and breathing are supported. It can trigger seizures in dependent patients or mixed overdoses, so supportive care is often chosen; it does not reverse barbiturates or alcohol.",
+   "source": "ATI ch 26, p.163; ATI ch 18, p.102; general knowledge; Unit 13"
+  },
+  {
+   "term": "Fluoxetine (Prozac)",
+   "names": [
+    "Fluoxetine"
+   ],
+   "html": "prototype SSRI for depression, OCD, panic, PTSD, PMDD and bulimia nervosa, where it is FDA-approved (usually 60 mg/day) and cuts bingeing and purging even without depression. Give in the morning; full effect takes up to 4 weeks. Boxed warning for suicidal thinking in youth; stop it 5 weeks before an MAOI.",
+   "source": "Boyd 7e Ch 32, Box 32.7, p.1516-1517; Lecture: Eating Disorders, slide 16; ATI ch 22, p.130-131; Unit 15"
+  },
+  {
+   "term": "Fluphenazine",
+   "names": [
+    "Fluphenazine"
+   ],
+   "html": "high-potency first-generation antipsychotic: high EPS risk, low sedation. Fluphenazine decanoate is a depot IM injection every 2 to 4 weeks for clients who struggle with adherence.",
+   "source": "ATI ch 24, p.143, p.146"
+  },
+  {
+   "term": "Fluvoxamine",
+   "names": [
+    "Fluvoxamine"
+   ],
+   "html": "SSRI used mainly for OCD, also for GAD, social anxiety disorder and PTSD; usual SSRI cautions apply.",
+   "source": "ATI ch 21, p.121, p.123"
+  },
+  {
+   "term": "Forensic nursing",
+   "names": [
+    "Forensic nursing"
+   ],
+   "html": "applies nursing science to legal proceedings: collecting evidence and caring for victims and perpetrators of violence, abuse and traumatic accidents.",
+   "source": "ATI ch 6, p.39; ATI ch 32, p.193"
+  },
+  {
+   "term": "Free association",
+   "names": [
+    "Free association"
+   ],
+   "html": "psychoanalytic technique of spontaneous, uncensored speaking about whatever comes to mind.",
+   "source": "ATI ch 7, p.45"
+  },
+  {
+   "term": "Galantamine",
+   "names": [
+    "Galantamine"
+   ],
+   "html": "cholinesterase inhibitor for mild to moderate Alzheimer's disease, usually given twice daily, with the same GI, bradycardia and drug-interaction cautions as donepezil.",
+   "source": "ATI ch 17, p.97"
+  },
+  {
+   "term": "Grounding techniques",
+   "names": [
+    "Grounding techniques"
+   ],
+   "html": "actions that anchor a dissociating client in the present, such as clapping hands, stomping feet, touching an object or ice, or showering.",
+   "source": "ATI ch 12, p.71"
+  },
+  {
+   "term": "Guanfacine",
+   "names": [
+    "Guanfacine"
+   ],
+   "html": "alpha-2 agonist for ADHD, tic disorders, and conduct and oppositional defiant disorders. Check BP and pulse at baseline and with dose changes; taper, because stopping abruptly causes rebound hypertension. Avoid alcohol and high-fat meals; swallow extended-release tablets whole.",
+   "source": "ATI ch 25, p.155"
+  },
+  {
+   "term": "Guided imagery",
+   "names": [
+    "Guided imagery"
+   ],
+   "html": "relaxation technique in which the client is led through calming personal images, such as walking on a beach.",
+   "source": "ATI ch 9, p.56"
+  },
+  {
+   "term": "Hallucinogen persisting perception disorder (HPPD)",
+   "names": [
+    "Hallucinogen persisting perception disorder",
+    "HPPD"
+   ],
+   "html": "flashbacks of hallucinogen effects that can recur for years after use; hallucinogens, PCP and inhalants have no real withdrawal.",
+   "source": "Boyd 7e Ch 31, p.1414; ATI ch 18, p.103; Unit 13"
+  },
+  {
+   "term": "Haloperidol",
+   "names": [
+    "Haloperidol"
+   ],
+   "html": "high-potency first-generation antipsychotic for psychosis, agitation, aggression and Tourette: high EPS, low sedation and anticholinergic effects. Monitor EPS with AIMS and watch for NMS (fever, rigidity). The decanoate depot is given IM every 2 to 4 weeks for nonadherence; improvement takes 2 to 4 weeks.",
+   "source": "ATI ch 24, p.143-146; ATI ch 31, p.190"
+  },
+  {
+   "term": "HALT",
+   "names": [
+    "HALT"
+   ],
+   "html": "relapse-prevention reminder to avoid getting too Hungry, Angry, Lonely or Tired.",
+   "source": "Pearson ch 11; Unit 13"
+  },
+  {
+   "term": "HEADSSS",
+   "names": [
+    "HEADSSS"
+   ],
+   "html": "adolescent psychosocial assessment: Home, Education or employment, Activities, Drugs, Sexuality, Suicide or depression, and Safety. The adolescent is the main source; caregivers add information.",
+   "source": "ATI ch 1, p.12"
+  },
+  {
+   "term": "Heterogeneous group",
+   "names": [
+    "Heterogeneous group"
+   ],
+   "html": "group whose members are not chosen for a shared characteristic, such as all clients on a unit.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Hidden agenda",
+   "names": [
+    "Hidden agenda"
+   ],
+   "html": "a group member or leader pursues goals that differ from the stated group goals, which disrupts the group.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Histrionic personality disorder (HPD)",
+   "names": [
+    "Histrionic personality disorder",
+    "HPD"
+   ],
+   "html": "Cluster B disorder of attention-seeking, dramatic, seductive behavior with shallow, shifting emotions; much more common in women. Nursing keeps professional boundaries, builds autonomy and problem solving, and praises behavior that is not attention-seeking.",
+   "source": "Lecture: PD/ICD, slide 13; Boyd 7e Ch 30, p.1376-1379; Unit 14"
+  },
+  {
+   "term": "Hoarding disorder",
+   "names": [
+    "Hoarding disorder"
+   ],
+   "html": "persistent difficulty discarding possessions, with distress at the thought of parting with them, functional impairment and often an unsafe home; more common in males.",
+   "source": "ATI ch 11, p.65-66"
+  },
+  {
+   "term": "Holmes and Rahe Stress Scale",
+   "names": [
+    "Holmes and Rahe Stress Scale"
+   ],
+   "html": "life-events questionnaire that totals Life Change Units to gauge stress; ATI gives no scoring cutoffs.",
+   "source": "ATI ch 9, p.55"
+  },
+  {
+   "term": "Homogeneous group",
+   "names": [
+    "Homogeneous group"
+   ],
+   "html": "group whose members share a chosen characteristic, such as a diagnosis or gender.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Hypertensive crisis",
+   "names": [
+    "Hypertensive crisis"
+   ],
+   "html": "dangerous rise in blood pressure in a client on an MAOI after tyramine foods, sympathomimetics such as decongestants, or TCAs: headache, nausea, tachycardia, sweating and changed level of consciousness. Treatment is IV phentolamine or nifedipine with cardiac monitoring.",
+   "source": "ATI ch 22, p.132-133"
+  },
+  {
+   "term": "Hypoactive delirium",
+   "names": [
+    "Hypoactive delirium"
+   ],
+   "html": "form of delirium marked by apathy and quietness rather than agitation; the other types are hyperactive, mixed and unclassified.",
+   "source": "ATI ch 17, p.96"
+  },
+  {
+   "term": "Hypokalemia",
+   "names": [
+    "Hypokalemia"
+   ],
+   "html": "low potassium, most common with purging (vomiting, laxatives, diuretics). It causes weakness, cramps, arrhythmia and sudden death; monitor the ECG and replace potassium as ordered.",
+   "source": "Boyd 7e Ch 32, p.1535; ATI ch 19, p.109; Unit 15"
+  },
+  {
+   "term": "Hyponatremia",
+   "names": [
+    "Hyponatremia"
+   ],
+   "html": "low sodium. SSRIs, SNRIs and carbamazepine (ATI calls it hypoosmolarity) can cause it, especially in older adults on diuretics, and low sodium raises lithium toward toxicity. In eating disorders it follows water loading, laxatives and diuretics.",
+   "source": "ATI ch 21, p.123-124; ATI ch 23, p.138-139; ATI ch 19, p.109"
+  },
+  {
+   "term": "Hypophosphatemia",
+   "names": [
+    "Hypophosphatemia"
+   ],
+   "html": "low phosphate from malnutrition that falls further when refeeding begins; the precursor of refeeding syndrome and a cause of sudden death. Recheck often early in refeeding and replace as ordered.",
+   "source": "Boyd 7e Ch 32, p.1515; Lecture: Eating Disorders, slide 10; Unit 15"
+  },
+  {
+   "term": "Iloperidone",
+   "names": [
+    "Iloperidone"
+   ],
+   "html": "second-generation antipsychotic with significant weight gain, prolonged QT and orthostatic hypotension; follow the titration schedule.",
+   "source": "ATI ch 24, p.147"
+  },
+  {
+   "term": "Impaired nurse",
+   "names": [
+    "Impaired nurse"
+   ],
+   "html": "a nurse whose practice is affected by substance use. Warning signs include mood swings, implausible absences, errors, alcohol on the breath and volunteering to give medications. Protect patients first: notify the supervisor, report through proper channels, and refer to a peer assistance program; covering up is enabling.",
+   "source": "Boyd 7e Ch 31, p.1475-1476; Unit 13"
+  },
+  {
+   "term": "Informal admission",
+   "names": [
+    "Informal admission"
+   ],
+   "html": "the least restrictive admission: the client poses no substantial threat and may leave at any time, even against medical advice.",
+   "source": "ATI ch 2, p.18"
+  },
+  {
+   "term": "Interpersonal psychotherapy (IPT)",
+   "names": [
+    "Interpersonal psychotherapy",
+    "IPT"
+   ],
+   "html": "therapy that improves relationships, communication, role transitions and bereavement, based on the idea that social context shapes many disorders. Used for depression and for anorexia and bulimia nervosa.",
+   "source": "ATI ch 7, p.45; ATI ch 13, p.77; Lecture: Eating Disorders, slides 11, 16; Unit 15"
+  },
+  {
+   "term": "Invasion of privacy",
+   "names": [
+    "Invasion of privacy"
+   ],
+   "html": "intentional tort of sharing or obtaining confidential information without the client's consent.",
+   "source": "ATI ch 2, p.21"
+  },
+  {
+   "term": "Ipecac",
+   "names": [
+    "Ipecac"
+   ],
+   "html": "emetic misused for purging; it damages the heart (cardiomyopathy, arrhythmias). Remove it from the patient's room.",
+   "source": "Boyd 7e Ch 32, Table 32.1, p.1508; Unit 15"
+  },
+  {
+   "term": "Kübler-Ross stages of grief / Kübler-Ross / Kubler-Ross",
+   "names": [
+    "Kübler-Ross stages of grief",
+    "Kübler-Ross",
+    "Kubler-Ross"
+   ],
+   "html": "five stages: denial, anger, bargaining, depression and acceptance. Clients do not always move through them in order, and timing varies.",
+   "source": "ATI ch 27, p.169"
+  },
+  {
+   "term": "Laissez-faire leadership",
+   "names": [
+    "Laissez-faire leadership"
+   ],
+   "html": "group leadership style in which the leader makes no attempt to control the group's direction.",
+   "source": "ATI ch 8, p.49"
+  },
+  {
+   "term": "Lamotrigine",
+   "names": [
+    "Lamotrigine"
+   ],
+   "html": "antiepileptic mood stabilizer used for bipolar maintenance. A serious rash, including Stevens-Johnson syndrome, means withhold and notify; slow titration lowers the risk. Valproate raises its level, carbamazepine lowers it, and it weakens oral contraceptives.",
+   "source": "ATI ch 23, p.139-140; ATI ch 14, p.82"
+  },
+  {
+   "term": "Limit setting",
+   "names": [
+    "Limit setting"
+   ],
+   "html": "stating the expected behavior and the consequence calmly, applying it the same way across all staff, and following through without punishment or anger; essential with ASPD, BPD and manipulative behavior.",
+   "source": "Boyd 7e Ch 30, p.1347, p.1352-1354; Lecture: PD/ICD, slide 2; Unit 14"
+  },
+  {
+   "term": "Lisdexamfetamine (Vyvanse)",
+   "names": [
+    "Lisdexamfetamine"
+   ],
+   "html": "CNS stimulant used for ADHD and for moderate to severe binge-eating disorder in adults, where it regulates appetite and reduces binges. It is habit-forming and may not suit a patient with a substance use disorder; monitor HR, BP and sleep, give the last dose before 4 p.m., and it is not a weight-loss drug.",
+   "source": "Lecture: Eating Disorders, slide 18; ATI ch 25, p.151; general knowledge; Unit 15"
+  },
+  {
+   "term": "Lithium",
+   "names": [
+    "Lithium"
+   ],
+   "html": "mood stabilizer with a narrow therapeutic range: maintenance level 0.6-1.2 mEq/L (ATI: same), drawn in the morning 10-12 hours after the last dose. Teach 1.5-3 L of fluid a day and steady salt intake; diuretics, NSAIDs and dehydration raise the level. Check BUN, creatinine and thyroid; hold for vomiting, diarrhea or coarse tremor.",
+   "source": "Lecture: Mood Disorders, slide 22; ATI ch 23, p.137-138"
+  },
+  {
+   "term": "Lithium toxicity",
+   "names": [
+    "Lithium toxicity"
+   ],
+   "html": "below 1.5 mEq/L: fine tremor, thirst, polyuria, GI upset; 1.5-2.0: coarse tremor, confusion, sedation, so withhold and notify; 2.0-2.5: tinnitus, ataxia, seizures, dilute polyuria; above 2.5: rapid coma and death, and hemodialysis may be needed.",
+   "source": "ATI ch 23, p.138"
+  },
+  {
+   "term": "Lofexidine",
+   "names": [
+    "Lofexidine"
+   ],
+   "html": "alpha-2 agonist that, like clonidine, eases the autonomic symptoms of opioid withdrawal but not craving; monitor BP and HR.",
+   "source": "general knowledge; Unit 13"
+  },
+  {
+   "term": "Long-acting injectable (LAI) / Depot injection",
+   "names": [
+    "Long-acting injectable",
+    "LAI",
+    "Depot injection"
+   ],
+   "html": "antipsychotic given IM for clients who struggle with daily pills: haloperidol or fluphenazine decanoate every 2 to 4 weeks, risperidone every 2 weeks, paliperidone every 28 days (Invega Trinza every 3 months), aripiprazole monthly. Second-generation depots take effect 2 to 6 weeks after the first injection; first-generation drugs improve symptoms in 2 to 4 weeks.",
+   "source": "ATI ch 24, p.146, p.149"
+  },
+  {
+   "term": "Lorazepam",
+   "names": [
+    "Lorazepam"
+   ],
+   "html": "benzodiazepine for anxiety, alcohol withdrawal, agitation in acute mania, and akathisia; the lecture prefers it for alcohol withdrawal in older adults and liver disease. IV doses can cause respiratory depression; flumazenil reverses toxicity. Avoid for anxiety in BPD.",
+   "source": "Lecture: SUD, slide 7; ATI ch 21, p.121-122; ATI ch 23, p.137; ATI ch 24, p.144; Lecture: PD/ICD, slide 9; Unit 13"
+  },
+  {
+   "term": "Lurasidone",
+   "names": [
+    "Lurasidone"
+   ],
+   "html": "second-generation antipsychotic approved for bipolar depression; give with at least 350 kcal of food for absorption. Low metabolic risk but can cause akathisia and parkinsonism.",
+   "source": "ATI ch 24, p.147; ATI ch 23, p.140"
+  },
+  {
+   "term": "Magical thinking",
+   "names": [
+    "Magical thinking"
+   ],
+   "html": "belief that one's thoughts or actions control events, such as believing a certain hat makes one invisible; seen in schizotypal personality disorder and in psychosis.",
+   "source": "ATI ch 15, p.86; Lecture: PD/ICD, slide 5; Unit 14"
+  },
+  {
+   "term": "Major depressive disorder (MDD)",
+   "names": [
+    "Major depressive disorder",
+    "MDD"
+   ],
+   "html": "unipolar depression with at least 5 findings, nearly every day for at least 2 weeks, such as depressed mood or anhedonia, sleep and weight change (over 5% in a month), poor concentration and suicidal ideation. Safety comes first: suicide risk is highest in the acute phase.",
+   "source": "ATI ch 13, p.75-76, p.79"
+  },
+  {
+   "term": "MAOI (monoamine oxidase inhibitor) / MAOIs",
+   "names": [
+    "MAOI",
+    "monoamine oxidase inhibitor",
+    "MAOIs"
+   ],
+   "html": "antidepressant class (phenelzine, isocarboxazid, tranylcypromine, transdermal selegiline) that blocks monoamine oxidase, raising norepinephrine, dopamine and serotonin. Requires a strict written tyramine diet and no OTC drugs without approval to prevent hypertensive crisis; never combine with SSRIs (serotonin syndrome).",
+   "source": "ATI ch 22, p.132-133"
+  },
+  {
+   "term": "MAST-G",
+   "names": [
+    "MAST-G"
+   ],
+   "html": "Michigan Alcoholism Screening Test, Geriatric Version: alcohol screening questionnaire for older adults.",
+   "source": "ATI ch 1, p.13"
+  },
+  {
+   "term": "MDMA (ecstasy)",
+   "names": [
+    "MDMA",
+    "ecstasy"
+   ],
+   "html": "stimulant club drug. Overdose causes malignant hyperthermia, rhabdomyolysis, and kidney and heart failure; it can also cause hyponatremia, teeth clenching, chills and sweating. Care is cooling, seizure precautions and a CK check.",
+   "source": "Lecture: SUD, slides 18, 28; general knowledge; Unit 13"
+  },
+  {
+   "term": "Medication holiday",
+   "names": [
+    "Medication holiday"
+   ],
+   "html": "planned break from a drug arranged with the provider, such as from a stimulant to offset growth suppression, or to manage SSRI sexual dysfunction.",
+   "source": "ATI ch 25, p.151; ATI ch 21, p.123"
+  },
+  {
+   "term": "Medication-assisted treatment (MAT)",
+   "names": [
+    "Medication-assisted treatment",
+    "MAT"
+   ],
+   "html": "use of approved drugs such as methadone, buprenorphine, naltrexone or nicotine replacement along with counseling; it is real treatment, not swapping one drug for another. Do not withhold pain relief from a patient on MAT.",
+   "source": "Lecture: SUD, slide 15; general knowledge; Unit 13"
+  },
+  {
+   "term": "Memantine",
+   "names": [
+    "Memantine"
+   ],
+   "html": "blocks calcium entry into nerve cells to slow cell death; approved for moderate to severe Alzheimer's disease and can be combined with a cholinesterase inhibitor. Watch for dizziness, headache, confusion and constipation.",
+   "source": "ATI ch 17, p.97-98"
+  },
+  {
+   "term": "Mentalization-based therapy (MBT)",
+   "names": [
+    "Mentalization-based therapy",
+    "MBT"
+   ],
+   "html": "psychotherapy that improves the ability to understand one's own and others' mental states; used in borderline and antisocial personality disorders.",
+   "source": "Boyd 7e Ch 30, p.1330; Lecture: PD/ICD, slides 9, 12; Unit 14"
+  },
+  {
+   "term": "Metabolic acidosis (laxative abuse)",
+   "names": [
+    "Metabolic acidosis"
+   ],
+   "html": "loss of bicarbonate from laxative abuse. Vomiting causes the opposite, metabolic alkalosis, so the pattern points to the purging method.",
+   "source": "Boyd 7e Ch 32, Table 32.1; ATI ch 19, p.109; Unit 15"
+  },
+  {
+   "term": "Metabolic syndrome",
+   "names": [
+    "Metabolic syndrome"
+   ],
+   "html": "weight gain, new or worsening diabetes, dyslipidemia and hypertension from second-generation antipsychotics, highest with clozapine and olanzapine. Check fasting glucose at baseline and periodically, lipids if weight rises more than 14 kg, and teach the client to report thirst, urination and hunger.",
+   "source": "ATI ch 24, p.146; ATI ch 25, p.156"
+  },
+  {
+   "term": "Methadone",
+   "names": [
+    "Methadone"
+   ],
+   "html": "full opioid agonist for opioid detox and maintenance that prevents withdrawal without a high. Dispensed daily from a federally approved clinic and tapered slowly. Its half-life is long, 15-30 hours (the syllabus says \"low\"). Watch for respiratory depression and QT prolongation.",
+   "source": "Boyd 7e Ch 31, p.1443; Lecture: SUD, slide 15; Syllabus p.176; ATI ch 26, p.162; general knowledge; Unit 13"
+  },
+  {
+   "term": "Methamphetamine",
+   "names": [
+    "Methamphetamine"
+   ],
+   "html": "long-acting stimulant (effects up to half a day) with hyperthermia, hypertension, paranoia and psychosis; long-term use causes severe tooth decay, skin sores and weight loss. No approved medication; contingency management is the best-evidence treatment.",
+   "source": "Boyd 7e Ch 31, p.1429-1430; Lecture: SUD, slide 8; Unit 13"
+  },
+  {
+   "term": "Methylphenidate",
+   "names": [
+    "Methylphenidate"
+   ],
+   "html": "CNS stimulant for ADHD that raises norepinephrine and dopamine. Monitor height, weight, VS and ECG; give the last dose before 4 p.m.; report hallucinations at once. It is a controlled substance; taper to avoid withdrawal, and never combine with an MAOI.",
+   "source": "ATI ch 25, p.151-152"
+  },
+  {
+   "term": "Mild anxiety",
+   "names": [
+    "Mild anxiety"
+   ],
+   "html": "everyday anxiety that sharpens perception, with restlessness, irritability and fidgeting such as foot tapping; the client can learn and solve problems.",
+   "source": "ATI ch 4, p.29"
+  },
+  {
+   "term": "Mindfulness",
+   "names": [
+    "Mindfulness"
+   ],
+   "html": "awareness of the present moment through all the senses, while learning to restructure negative thoughts; also one of the DBT skills.",
+   "source": "ATI ch 9, p.56; Boyd 7e Ch 30, p.1330"
+  },
+  {
+   "term": "Mirtazapine",
+   "names": [
+    "Mirtazapine"
+   ],
+   "html": "atypical antidepressant that increases release of serotonin and norepinephrine; works sooner and causes less sexual dysfunction than SSRIs. Expect sleepiness, increased appetite, weight gain and higher cholesterol.",
+   "source": "ATI ch 22, p.132"
+  },
+  {
+   "term": "Modeling",
+   "names": [
+    "Modeling"
+   ],
+   "html": "behavioral technique in which the client imitates a therapist or other role model; used to build interpersonal skills in the milieu.",
+   "source": "ATI ch 7, p.46"
+  },
+  {
+   "term": "Mood stabilizer",
+   "names": [
+    "Mood stabilizer"
+   ],
+   "html": "drug that controls mania and prevents relapse to mania or depression, such as lithium and the antiepileptics valproate, carbamazepine and lamotrigine. In BPD they target mood swings only.",
+   "source": "ATI ch 23, p.137, p.139; Boyd 7e Ch 30, p.1350"
+  },
+  {
+   "term": "Mourning",
+   "names": [
+    "Mourning"
+   ],
+   "html": "the outward display of grief; bereavement includes both grief and mourning.",
+   "source": "ATI ch 27, p.169"
+  },
+  {
+   "term": "Multigenerational issues",
+   "names": [
+    "Multigenerational issues"
+   ],
+   "html": "family themes that persist for at least three generations, such as substance use, dysfunctional grief or divorce.",
+   "source": "ATI ch 8, p.51"
+  },
+  {
+   "term": "Naloxone (Narcan)",
+   "names": [
+    "Naloxone"
+   ],
+   "html": "opioid antagonist used to rescue a suspected opioid overdose (slow breathing, pinpoint pupils, unresponsiveness), given IM, SQ, IV or intranasally alongside airway and ventilation support. IV works in about 2 minutes but lasts only 30-81 minutes, so watch for re-sedation and repeat doses; it can precipitate withdrawal.",
+   "source": "Boyd 7e Ch 31, p.1441; Lecture: SUD, slide 14; ATI ch 26, p.163; Unit 13"
+  },
+  {
+   "term": "Naltrexone (ReVia, Vivitrol)",
+   "names": [
+    "Naltrexone"
+   ],
+   "html": "opioid antagonist for relapse prevention in alcohol and opioid use disorder, 50 mg by mouth daily or 380 mg IM monthly. The patient must be opioid-free 7-10 days or withdrawal is precipitated; check LFTs. Wear a medical ID because opioid pain medicine will not work. Not for withdrawal or pregnancy.",
+   "source": "Boyd 7e Ch 31, p.1425-1426; Lecture: SUD, slide 7; ATI ch 26, p.162; Unit 13"
+  },
+  {
+   "term": "Narcissistic personality disorder (NPD)",
+   "names": [
+    "Narcissistic personality disorder",
+    "NPD"
+   ],
+   "html": "Cluster B disorder of grandiosity, constant need for admiration and lack of empathy, with rage or indifference at criticism and fragile self-esteem. Avoid power struggles and help the patient set concrete goals of their own.",
+   "source": "Lecture: PD/ICD, slide 14; Boyd 7e Ch 30, p.1379-1381; Unit 14"
+  },
+  {
+   "term": "NEECHAM Confusion Scale",
+   "names": [
+    "NEECHAM Confusion Scale"
+   ],
+   "html": "Neelon-Champagne scale used, like the CAM, to screen for delirium.",
+   "source": "ATI ch 17, p.95"
+  },
+  {
+   "term": "Negativism",
+   "names": [
+    "Negativism"
+   ],
+   "html": "doing the opposite of what is requested; a catatonic behavior.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Neonatal abstinence syndrome (NAS)",
+   "names": [
+    "Neonatal abstinence syndrome",
+    "NAS"
+   ],
+   "html": "withdrawal in a newborn after opioid exposure during pregnancy.",
+   "source": "Lecture: SUD, slides 12, 24; Unit 13"
+  },
+  {
+   "term": "Nicotine replacement therapy (NRT)",
+   "names": [
+    "Nicotine replacement therapy",
+    "NRT"
+   ],
+   "html": "patch, gum, lozenge, nasal spray or inhaler that replaces nicotine and nearly doubles quit rates. Patch on in the morning and off at bedtime, removed before MRI; chew gum slowly over 30 minutes with nothing by mouth 15 minutes before; no other nicotine while using it.",
+   "source": "ATI ch 26, p.163; Lecture: SUD, slide 10; Unit 13"
+  },
+  {
+   "term": "No-suicide contract / No-harm contract",
+   "names": [
+    "No-suicide contract",
+    "No-harm contract"
+   ],
+   "html": "verbal or written promise not to self-harm. The course says not to rely on one because it has not been shown to work; use a written safety plan and a commitment to treatment statement instead (ATI: not legally binding, never a substitute for other safety measures, and discouraged in crisis or with intoxicated, psychotic or impulsive clients).",
+   "source": "Boyd 7e Ch 22, p.849-854; ATI ch 30, p.187; Unit 10"
+  },
+  {
+   "term": "Obsessive-compulsive disorder (OCD)",
+   "names": [
+    "Obsessive-compulsive disorder",
+    "OCD"
+   ],
+   "html": "intrusive, distressing thoughts (obsessions) relieved by repetitive behaviors (compulsions) such as handwashing; the person finds them excessive. Grouped with hoarding and body dysmorphic disorder; the Y-BOCS measures severity.",
+   "source": "ATI ch 11, p.65-66; Lecture: PD/ICD, slide 17"
+  },
+  {
+   "term": "Obsessive-compulsive personality disorder (OCPD)",
+   "names": [
+    "Obsessive-compulsive personality disorder",
+    "OCPD"
+   ],
+   "html": "Cluster C disorder of orderliness, perfectionism and control: rigid, stubborn, workaholic, without true obsessions or compulsions, and egosyntonic. Treat physical symptoms first, accept the need for order, avoid power struggles; SSRIs for comorbid anxiety.",
+   "source": "Lecture: PD/ICD, slide 17; Boyd 7e Ch 30, p.1386-1388; Unit 14"
+  },
+  {
+   "term": "Olanzapine",
+   "names": [
+    "Olanzapine"
+   ],
+   "html": "second-generation antipsychotic with high risk of weight gain, diabetes and dyslipidemia; monitor glucose and lipids. Observe at least 3 hours after an extended-release injection. Used off-label in anorexia nervosa to aid weight gain and ease anxiety and eating-disorder thoughts; get an ECG and explain its purpose honestly.",
+   "source": "ATI ch 24, p.147; Lecture: Eating Disorders, slide 11; Unit 15"
+  },
+  {
+   "term": "Opioid antagonist",
+   "names": [
+    "Opioid antagonist"
+   ],
+   "html": "drug that blocks opioid receptors: naloxone for overdose rescue and naltrexone for relapse prevention. Either can precipitate withdrawal in a dependent person.",
+   "source": "ATI ch 26, p.162-163; Boyd 7e Ch 31, p.1441; Unit 13"
+  },
+  {
+   "term": "Oppositional defiant disorder (ODD)",
+   "names": [
+    "Oppositional defiant disorder",
+    "ODD"
+   ],
+   "html": "childhood pattern of negativity, defiance of authority, arguing, limit testing and refusing responsibility, usually at home toward the person best known; the child does not see it as defiance. It can progress to conduct disorder.",
+   "source": "ATI ch 28, p.174"
+  },
+  {
+   "term": "Orthorexia",
+   "names": [
+    "Orthorexia"
+   ],
+   "html": "not a DSM diagnosis: fixation on eating only \"healthy\" food.",
+   "source": "Lecture: Eating Disorders, slide 2; Unit 15"
+  },
+  {
+   "term": "OSFED",
+   "names": [
+    "OSFED"
+   ],
+   "html": "eating disorders that cause distress but do not meet full criteria for another diagnosis, including atypical anorexia nervosa, purging disorder and night eating syndrome. They still need treatment and can carry full medical risk.",
+   "source": "Lecture: Eating Disorders, slides 3, 20; Boyd 7e Ch 32, p.1550; Unit 15"
+  },
+  {
+   "term": "Overgeneralization",
+   "names": [
+    "Overgeneralization"
+   ],
+   "html": "cognitive distortion that draws a sweeping conclusion from one fact, as in \"Other people don't like me because I'm fat.\"",
+   "source": "ATI ch 19, p.108"
+  },
+  {
+   "term": "Oxazepam",
+   "names": [
+    "Oxazepam"
+   ],
+   "html": "benzodiazepine ATI lists for alcohol withdrawal and anxiety; same CNS-depression and taper cautions as other benzodiazepines.",
+   "source": "ATI ch 26, p.161; ATI ch 21, p.121"
+  },
+  {
+   "term": "Paliperidone",
+   "names": [
+    "Paliperidone"
+   ],
+   "html": "second-generation antipsychotic with significant metabolic risk, prolonged QT and orthostasis. The extended-release injection is given every 28 days, and Invega Trinza every 3 months.",
+   "source": "ATI ch 24, p.147-149"
+  },
+  {
+   "term": "Paradoxical response",
+   "names": [
+    "Paradoxical response"
+   ],
+   "html": "insomnia, excitation, euphoria, anxiety or rage after a benzodiazepine, the opposite of the expected calming; notify the provider.",
+   "source": "ATI ch 21, p.122"
+  },
+  {
+   "term": "Paranoid personality disorder",
+   "names": [
+    "Paranoid personality disorder"
+   ],
+   "html": "Cluster A disorder of pervasive suspicion and mistrust: hypervigilant, holds grudges, hostile, and a strong predictor of violence and stalking. Be honest, calm and consistent, keep every promise, never whisper or laugh within earshot, respect space and assess violence risk.",
+   "source": "Lecture: PD/ICD, slide 3; Boyd 7e Ch 30, p.1311-1313; Unit 14"
+  },
+  {
+   "term": "Paraphrasing",
+   "names": [
+    "Paraphrasing"
+   ],
+   "html": "clarifying technique that restates the client's feelings and thoughts so the client can confirm them.",
+   "source": "ATI ch 3, p.25"
+  },
+  {
+   "term": "Paroxetine",
+   "names": [
+    "Paroxetine"
+   ],
+   "html": "prototype SSRI for anxiety disorders, OCD, PTSD and depression; can cause insomnia. Early effects (nausea, tremor) fade; sexual dysfunction and weight gain appear after 5-6 weeks. Check sodium in older adults on diuretics, watch for serotonin syndrome and bleeding, and taper rather than stop.",
+   "source": "ATI ch 21, p.123-124"
+  },
+  {
+   "term": "Partial hospitalization program",
+   "names": [
+    "Partial hospitalization program"
+   ],
+   "html": "intense short-term daytime treatment for clients well enough to sleep at home with a responsible person there; also a step down after inpatient eating-disorder care.",
+   "source": "ATI ch 6, p.40; Boyd 7e Ch 32, p.1520"
+  },
+  {
+   "term": "Passive-aggressive personality disorder",
+   "names": [
+    "Passive-aggressive personality disorder"
+   ],
+   "html": "syllabus term for passive resistance to demands for adequate performance at work and in social life. It is not one of the 10 DSM-5-TR personality disorders and belongs to no cluster.",
+   "source": "Syllabus, Unit 14 key terms; Lecture: PD/ICD, slide 2; Unit 14"
+  },
+  {
+   "term": "PCP (phencyclidine)",
+   "names": [
+    "PCP",
+    "phencyclidine"
+   ],
+   "html": "dissociative drug that makes users feel superhuman, belligerent and numb to pain, with nystagmus, hypertension, rigidity and seizures; overdose can cause adrenergic crisis and malignant hyperthermia. No withdrawal or antidote; keep stimuli minimal and check temperature and CK.",
+   "source": "Townsend ch 4; Boyd 7e Ch 31, p.1415; Lecture: SUD, slide 28; Unit 13"
+  },
+  {
+   "term": "Personalization",
+   "names": [
+    "Personalization"
+   ],
+   "html": "cognitive distortion that assumes events are about oneself, as in \"Everyone in the hallway is looking at me.\"",
+   "source": "ATI ch 19, p.108"
+  },
+  {
+   "term": "Phenelzine",
+   "names": [
+    "Phenelzine"
+   ],
+   "html": "prototype MAOI for depression (first-line for atypical depression), panic and social anxiety. Requires a strict written tyramine diet and no OTC drugs; watch for hypertensive crisis and orthostasis. Never combine with SSRIs or meperidine; avoid within 10-14 days of surgery.",
+   "source": "ATI ch 22, p.132-133"
+  },
+  {
+   "term": "PHQ-15",
+   "names": [
+    "PHQ-15"
+   ],
+   "html": "Patient Health Questionnaire 15: screen for the 15 most common somatic symptoms, used in somatic symptom disorder.",
+   "source": "ATI ch 20, p.113"
+  },
+  {
+   "term": "Pica",
+   "names": [
+    "Pica"
+   ],
+   "html": "eating non-food substances such as dirt, starch, soap or ice for at least 1 month.",
+   "source": "Lecture: Eating Disorders, slide 19; Boyd 7e Ch 32, p.1488; Unit 15"
+  },
+  {
+   "term": "Piloerection / Gooseflesh",
+   "names": [
+    "Piloerection",
+    "Gooseflesh"
+   ],
+   "html": "goose bumps; a sign of opioid withdrawal along with yawning, runny nose, dilated pupils and diarrhea.",
+   "source": "ATI ch 18, p.102; Boyd 7e Ch 31, Table 31.4; Unit 13"
+  },
+  {
+   "term": "Polydrug use",
+   "names": [
+    "Polydrug use"
+   ],
+   "html": "using more than one substance at once, which multiplies risk: alcohol with benzodiazepines or opioids deepens respiratory depression, and cocaine with alcohol forms cocaethylene.",
+   "source": "Boyd 7e Ch 31, p.1428, p.1439; Unit 13"
+  },
+  {
+   "term": "Postpartum onset",
+   "names": [
+    "Postpartum onset"
+   ],
+   "html": "depression specifier for an episode beginning within 4 weeks of childbirth; delusions can put the newborn at risk of harm.",
+   "source": "ATI ch 13, p.75"
+  },
+  {
+   "term": "Prazosin",
+   "names": [
+    "Prazosin"
+   ],
+   "html": "drug that reduces nightmares, hypervigilance and insomnia in PTSD. ATI calls it a centrally acting alpha agonist; it is an alpha-1 blocker.",
+   "source": "ATI ch 12, p.71; ATI ch 21, p.121; general knowledge"
+  },
+  {
+   "term": "Precipitated withdrawal",
+   "names": [
+    "Precipitated withdrawal"
+   ],
+   "html": "sudden opioid withdrawal (agitation, vomiting, tachycardia) when an antagonist such as naloxone or naltrexone, or buprenorphine started too soon, displaces opioids in a dependent person. Naltrexone requires 7-10 opioid-free days to avoid it.",
+   "source": "Boyd 7e Ch 31, p.1425-1426, p.1441; general knowledge; Unit 13"
+  },
+  {
+   "term": "Presupposition question",
+   "names": [
+    "Presupposition question"
+   ],
+   "html": "question that asks the client to imagine life without the disorder, to explore goals and motivation.",
+   "source": "ATI ch 3, p.25"
+  },
+  {
+   "term": "Primary prevention",
+   "names": [
+    "Primary prevention"
+   ],
+   "html": "promoting health and preventing mental health problems before they occur, such as stress-reduction or coping education.",
+   "source": "ATI ch 6, p.40; ATI ch 29, p.182"
+  },
+  {
+   "term": "Priority restructuring",
+   "names": [
+    "Priority restructuring"
+   ],
+   "html": "cognitive reframing technique in which the client reorders priorities to reduce the number of stressors, such as delegating tasks.",
+   "source": "ATI ch 9, p.56; ATI ch 7, p.46"
+  },
+  {
+   "term": "Progressive muscle relaxation",
+   "names": [
+    "Progressive muscle relaxation"
+   ],
+   "html": "tensing and then relaxing muscle groups one after another to relieve tension; can be done almost anywhere.",
+   "source": "ATI ch 9, p.56"
+  },
+  {
+   "term": "Projective question",
+   "names": [
+    "Projective question"
+   ],
+   "html": "\"what if\" question that helps the client explore feelings and possible solutions.",
+   "source": "ATI ch 3, p.25"
+  },
+  {
+   "term": "Propranolol",
+   "names": [
+    "Propranolol"
+   ],
+   "html": "beta blocker that lowers the autonomic signs of anxiety, panic and PTSD (high vital signs, hypervigilance, insomnia), treats lithium tremor and akathisia, and is an alcohol-withdrawal adjunct that also reduces craving. Hold if HR is below 50.",
+   "source": "ATI ch 12, p.71; ATI ch 23, p.137; ATI ch 24, p.144; ATI ch 26, p.161"
+  },
+  {
+   "term": "Pseudocyesis",
+   "names": [
+    "Pseudocyesis"
+   ],
+   "html": "false pregnancy in a client with an extreme desire to be pregnant; listed with conversion disorder.",
+   "source": "ATI ch 20, p.115"
+  },
+  {
+   "term": "Psychoanalysis",
+   "names": [
+    "Psychoanalysis"
+   ],
+   "html": "Freud's therapy that resolves unconscious conflicts from early childhood through talk, free association and dream analysis over months to years; seldom used alone today.",
+   "source": "ATI ch 7, p.45"
+  },
+  {
+   "term": "Psychological factors affecting other medical conditions",
+   "names": [
+    "Psychological factors affecting other medical conditions"
+   ],
+   "html": "psychological or behavioral factors that worsen a confirmed medical condition, delay recovery or interfere with adherence.",
+   "source": "ATI ch 20, p.115"
+  },
+  {
+   "term": "Quetiapine",
+   "names": [
+    "Quetiapine"
+   ],
+   "html": "second-generation antipsychotic approved for bipolar depression, with moderate metabolic risk, sedation, orthostasis and cataracts.",
+   "source": "ATI ch 24, p.147; ATI ch 14, p.82"
+  },
+  {
+   "term": "Re-sedation (renarcotization)",
+   "names": [
+    "Re-sedation"
+   ],
+   "html": "return of opioid sedation and slow breathing when naloxone (active 30-81 minutes) wears off before the opioid does; reassess breathing every few minutes and repeat the dose.",
+   "source": "Boyd 7e Ch 31, p.1441; Lecture: SUD, slide 14; Unit 13"
+  },
+  {
+   "term": "Reattribution treatment",
+   "names": [
+    "Reattribution treatment"
+   ],
+   "html": "four-stage approach for somatic symptoms that helps the client link physical symptoms with psychological factors: feeling understood, broadening the agenda, making the link, and negotiating further treatment.",
+   "source": "ATI ch 20, p.114"
+  },
+  {
+   "term": "Relapse prevention",
+   "names": [
+    "Relapse prevention"
+   ],
+   "html": "plan that names personal triggers and early warning signs, builds coping and refusal skills, and lists supports and an emergency contact. A concrete trigger-and-support plan is a sign of recovery; a lapse is a cue to re-engage.",
+   "source": "Boyd 7e Ch 31, p.1470; Boyd 7e Ch 42, p.2041-2043; Unit 13"
+  },
+  {
+   "term": "Retrograde amnesia",
+   "names": [
+    "Retrograde amnesia"
+   ],
+   "html": "loss of memory for events leading up to a procedure; expected short term after ECT.",
+   "source": "ATI ch 10, p.60"
+  },
+  {
+   "term": "Rhabdomyolysis",
+   "names": [
+    "Rhabdomyolysis"
+   ],
+   "html": "muscle breakdown that can cause kidney failure; a risk with stimulants, MDMA, PCP or after lying unconscious. Check CK.",
+   "source": "Lecture: SUD, slides 18, 28; Unit 13"
+  },
+  {
+   "term": "Risperidone",
+   "names": [
+    "Risperidone"
+   ],
+   "html": "prototype second-generation antipsychotic for positive and negative symptoms, also used for autism and conduct disorder in youth. Monitor fasting glucose and weight (metabolic syndrome), prolactin effects and EPS. Depot IM every 2 weeks; an orally disintegrating tablet helps if the client cheeks pills. Not for clients with dementia.",
+   "source": "ATI ch 24, p.146-147, p.149; ATI ch 25, p.156"
+  },
+  {
+   "term": "Rivastigmine",
+   "names": [
+    "Rivastigmine"
+   ],
+   "html": "cholinesterase inhibitor for mild to moderate Alzheimer's disease, given twice daily with food or as a once-daily patch; same GI and bradycardia cautions as donepezil.",
+   "source": "ATI ch 17, p.97"
+  },
+  {
+   "term": "Rumination disorder",
+   "names": [
+    "Rumination disorder"
+   ],
+   "html": "repeated regurgitation, rechewing, reswallowing or spitting out of food for at least 1 month.",
+   "source": "Lecture: Eating Disorders, slide 19; Unit 15"
+  },
+  {
+   "term": "SAFE-T",
+   "names": [
+    "SAFE-T"
+   ],
+   "html": "Suicide Assessment Five-step Evaluation and Triage, the tool ATI names for monitoring suicide risk.",
+   "source": "ATI ch 30, p.185"
+  },
+  {
+   "term": "Safety plan",
+   "names": [
+    "Safety plan"
+   ],
+   "html": "written plan that lists warning signs, coping steps and who to call when urges to self-harm rise; recommended with a commitment to treatment instead of a no-harm contract.",
+   "source": "Boyd 7e Ch 22, p.850, p.854; Boyd 7e Ch 30, p.1356; Unit 14"
+  },
+  {
+   "term": "Sarcopenia",
+   "names": [
+    "Sarcopenia"
+   ],
+   "html": "loss of muscle mass and strength from starvation; with low bone density it raises fall risk, so use fall precautions and physical therapy.",
+   "source": "Lecture: Eating Disorders, slide 9; Boyd 7e Ch 32, p.1517; Unit 15"
+  },
+  {
+   "term": "Scapegoating",
+   "names": [
+    "Scapegoating"
+   ],
+   "html": "blaming a family member with little power for the family's problems.",
+   "source": "ATI ch 8, p.51"
+  },
+  {
+   "term": "Schizoaffective disorder",
+   "names": [
+    "Schizoaffective disorder"
+   ],
+   "html": "meets criteria for both schizophrenia and a depressive or bipolar disorder.",
+   "source": "ATI ch 15, p.85"
+  },
+  {
+   "term": "Schizoid personality disorder",
+   "names": [
+    "Schizoid personality disorder"
+   ],
+   "html": "Cluster A disorder of detachment and indifference to relationships, praise and criticism, with flat affect and a lifelong preference for being alone. Boyd: balance social activity, enough to prevent retreat but not more than the patient can tolerate (ATI: respect the need to isolate). Social skills training helps.",
+   "source": "Lecture: PD/ICD, slide 4; Boyd 7e Ch 30, p.1313-1314; ATI ch 16, p.92; Unit 14"
+  },
+  {
+   "term": "Schizophrenia",
+   "names": [
+    "Schizophrenia"
+   ],
+   "html": "psychotic disorder lasting at least 6 months that markedly impairs work or school, self-care and relationships, with positive, negative, cognitive and affective symptoms; onset is mid-teens to mid-20s.",
+   "source": "ATI ch 15, p.85"
+  },
+  {
+   "term": "Schizophreniform disorder",
+   "names": [
+    "Schizophreniform disorder"
+   ],
+   "html": "schizophrenia-like illness lasting 1 to 6 months; social or occupational dysfunction may not be apparent.",
+   "source": "ATI ch 15, p.85"
+  },
+  {
+   "term": "Schizotypal personality disorder",
+   "names": [
+    "Schizotypal personality disorder"
+   ],
+   "html": "Cluster A disorder of odd beliefs, magical thinking, ideas of reference, odd speech and dress, and social anxiety, with brief psychotic episodes under stress; often comorbid with depression. Screen for suicide, teach social and cognitive skills, and give antipsychotics for paranoia.",
+   "source": "Lecture: PD/ICD, slide 5; Boyd 7e Ch 30, p.1315-1317; Unit 14"
+  },
+  {
+   "term": "Seasonal affective disorder (SAD)",
+   "names": [
+    "Seasonal affective disorder",
+    "SAD"
+   ],
+   "html": "depression that recurs seasonally, usually in winter; first-line treatment is light therapy with a 10,000-lux light box for 30 minutes a day.",
+   "source": "ATI ch 13, p.75, p.77"
+  },
+  {
+   "term": "Second-generation antipsychotic / Atypical antipsychotic",
+   "names": [
+    "Second-generation antipsychotic",
+    "Atypical antipsychotic"
+   ],
+   "html": "antipsychotic that mainly blocks serotonin and, less, dopamine (risperidone, olanzapine, quetiapine, clozapine, ziprasidone); treats positive and negative symptoms with fewer EPS but higher risk of metabolic syndrome. Not for older adults with dementia.",
+   "source": "ATI ch 24, p.146-148"
+  },
+  {
+   "term": "Secondary prevention",
+   "names": [
+    "Secondary prevention"
+   ],
+   "html": "early detection and prompt treatment, such as screening older adults for depression or suicide precautions in an acute crisis.",
+   "source": "ATI ch 6, p.40; ATI ch 30, p.186"
+  },
+  {
+   "term": "Sedative-hypnotics",
+   "names": [
+    "Sedative-hypnotics"
+   ],
+   "html": "CNS depressants, including benzodiazepines and barbiturates, whose intoxication resembles alcohol's. Both overdose (respiratory depression) and abrupt withdrawal (seizures, delirium) can kill, so withdrawal uses a slow long-acting benzodiazepine or phenobarbital taper. Flumazenil reverses benzodiazepines only; barbiturates have no antidote.",
+   "source": "Boyd 7e Ch 31, p.1415-1418; Saunders ch 67; ATI ch 18, p.102; Unit 13"
+  },
+  {
+   "term": "Selegiline",
+   "names": [
+    "Selegiline"
+   ],
+   "html": "MAOI given as a transdermal patch. Apply to clean, dry skin and treat local rash with a topical glucocorticoid; MAOI diet and drug rules apply, and it is contraindicated with carbamazepine or oxcarbazepine.",
+   "source": "ATI ch 22, p.132-133"
+  },
+  {
+   "term": "Separation anxiety disorder",
+   "names": [
+    "Separation anxiety disorder"
+   ],
+   "html": "excessive fear or anxiety when apart from an attachment figure; in children it can become school refusal and often comes with depression.",
+   "source": "ATI ch 11, p.65; ATI ch 28, p.174"
+  },
+  {
+   "term": "Sertraline",
+   "names": [
+    "Sertraline"
+   ],
+   "html": "SSRI and a first-line drug for depression, panic, OCD, social anxiety disorder and PTSD. Effect builds over up to 4 weeks; sexual dysfunction and weight gain may appear after 5-6 weeks. Check sodium in older adults, avoid St. John's wort, and do not stop abruptly.",
+   "source": "ATI ch 21, p.121, p.123-124; ATI ch 13, p.77"
+  },
+  {
+   "term": "Severe anxiety",
+   "names": [
+    "Severe anxiety"
+   ],
+   "html": "greatly narrowed, distorted perception with confusion, impending doom, hyperventilation and tachycardia; the client cannot learn, solve problems or take direction. Stay with the client and use short, simple, firm statements.",
+   "source": "ATI ch 4, p.29-30"
+  },
+  {
+   "term": "Shaken baby syndrome",
+   "names": [
+    "Shaken baby syndrome"
+   ],
+   "html": "physical abuse of an infant causing intracranial and retinal hemorrhage, bulging fontanels, increased head circumference, respiratory distress and altered consciousness. Any bruising before 6 months is suspicious; report it.",
+   "source": "ATI ch 32, p.194"
+  },
+  {
+   "term": "Show of force",
+   "names": [
+    "Show of force"
+   ],
+   "html": "four to six staff present and in view of an escalating client, to discourage violence.",
+   "source": "ATI ch 31, p.190"
+  },
+  {
+   "term": "SMART Recovery",
+   "names": [
+    "SMART Recovery"
+   ],
+   "html": "self-help alternative to 12-step groups that uses a harm-reduction philosophy.",
+   "source": "Boyd 7e Ch 31, p.1472-1473; Lecture: SUD, slide 29; Unit 13"
+  },
+  {
+   "term": "SNRI (serotonin-norepinephrine reuptake inhibitor) / SNRIs",
+   "names": [
+    "SNRI",
+    "serotonin-norepinephrine reuptake inhibitor",
+    "SNRIs"
+   ],
+   "html": "antidepressants that block reuptake of serotonin and norepinephrine (venlafaxine, duloxetine, desvenlafaxine, levomilnacipran); used for depression, panic and GAD. Monitor BP, weight and sodium, watch for serotonin syndrome, and taper to stop.",
+   "source": "ATI ch 21, p.124-125; ATI ch 22, p.132"
+  },
+  {
+   "term": "Social skills training",
+   "names": [
+    "Social skills training"
+   ],
+   "html": "structured teaching and practice of communication and interaction skills; the main therapy for schizoid and schizotypal personality disorders and part of care for avoidant PD.",
+   "source": "Lecture: PD/ICD, slides 4-5, 15; Unit 14"
+  },
+  {
+   "term": "SSRI (selective serotonin reuptake inhibitor) / SSRIs",
+   "names": [
+    "SSRI",
+    "selective serotonin reuptake inhibitor",
+    "SSRIs"
+   ],
+   "html": "first-line antidepressants (fluoxetine, sertraline, paroxetine, citalopram, escitalopram, fluvoxamine) that block serotonin reuptake. Watch for serotonin syndrome, hyponatremia, bleeding and early suicidal thinking in youth; never combine with MAOIs; taper to stop.",
+   "source": "ATI ch 21, p.123-124; ATI ch 22, p.130-131"
+  },
+  {
+   "term": "St. John's wort",
+   "names": [
+    "St. John's wort"
+   ],
+   "html": "herbal product, not FDA-regulated, used for mild depression. Combined with SSRIs or other antidepressants it can cause fatal serotonin syndrome, and it changes other drug levels; it also causes photosensitivity.",
+   "source": "ATI ch 13, p.77"
+  },
+  {
+   "term": "Stevens-Johnson syndrome",
+   "names": [
+    "Stevens-Johnson syndrome"
+   ],
+   "html": "serious skin reaction to carbamazepine or lamotrigine; withhold the drug and notify the provider for any serious rash.",
+   "source": "ATI ch 23, p.139"
+  },
+  {
+   "term": "Stimulant / CNS stimulant",
+   "names": [
+    "Stimulant",
+    "CNS stimulant"
+   ],
+   "html": "drug that raises norepinephrine and dopamine, such as cocaine, amphetamines and methylphenidate. Intoxication brings dilated pupils, tachycardia, hypertension and hyperthermia; withdrawal is a crash with depression and suicide risk. Prescribed stimulants treat ADHD.",
+   "source": "Boyd 7e Ch 31, p.1427-1430; ATI ch 25, p.151; Unit 13"
+  },
+  {
+   "term": "Stupor",
+   "names": [
+    "Stupor"
+   ],
+   "html": "motionless, coma-like state; a catatonic sign, and a level of consciousness that needs vigorous or painful stimuli to get a brief response.",
+   "source": "ATI ch 15, p.86; ATI ch 1, p.11"
+  },
+  {
+   "term": "Subgroup",
+   "names": [
+    "Subgroup"
+   ],
+   "html": "a few group members who function separately from the rest, such as two who conspire to exclude others.",
+   "source": "ATI ch 8, p.49, p.53"
+  },
+  {
+   "term": "Substitution therapy",
+   "names": [
+    "Substitution therapy"
+   ],
+   "html": "replacing an abused substance with a cross-tolerant drug and tapering it, such as benzodiazepines for alcohol withdrawal or methadone for opioids.",
+   "source": "ATI ch 26, p.161-162"
+  },
+  {
+   "term": "Succinylcholine",
+   "names": [
+    "Succinylcholine"
+   ],
+   "html": "muscle relaxant given after the anesthetic during ECT to prevent injury; it also paralyzes the breathing muscles, so the client needs ventilation and oxygen until breathing returns.",
+   "source": "ATI ch 10, p.59"
+  },
+  {
+   "term": "Suicide precautions",
+   "names": [
+    "Suicide precautions"
+   ],
+   "html": "one-to-one constant observation with documented staff and times, notes every 15 minutes, a search of belongings with the client present, removal of sharps, belts and cords, plastic utensils, no private room, hands visible and checks that medications are swallowed.",
+   "source": "ATI ch 30, p.186"
+  },
+  {
+   "term": "Synthetic cannabinoids",
+   "names": [
+    "Synthetic cannabinoids"
+   ],
+   "html": "lab-made cannabis-like drugs (Spice, K2) that are unpredictable, can be fatal and have no antidote.",
+   "source": "Boyd 7e Ch 31, p.1437; Lecture: SUD, slide 12; Unit 13"
+  },
+  {
+   "term": "TCA (tricyclic antidepressant) / TCAs",
+   "names": [
+    "TCA",
+    "tricyclic antidepressant",
+    "TCAs"
+   ],
+   "html": "antidepressants that block norepinephrine and serotonin reuptake (amitriptyline, desipramine, clomipramine). Anticholinergic effects, orthostasis and sedation are common; overdose causes fatal dysrhythmias, so limit supply in suicidal clients and get a baseline ECG.",
+   "source": "ATI ch 22, p.129-130; ATI ch 25, p.153"
+  },
+  {
+   "term": "Temporary emergency admission",
+   "names": [
+    "Temporary emergency admission"
+   ],
+   "html": "admission for a client who cannot make decisions and is a current danger; a court hearing follows within 72 hours.",
+   "source": "ATI ch 2, p.18"
+  },
+  {
+   "term": "Tertiary prevention",
+   "names": [
+    "Tertiary prevention"
+   ],
+   "html": "rehabilitation and preventing further deterioration in people already ill, such as support groups after substance treatment or support for survivors of suicide.",
+   "source": "ATI ch 6, p.40; ATI ch 30, p.186"
+  },
+  {
+   "term": "Thiamine (vitamin B1)",
+   "names": [
+    "Thiamine"
+   ],
+   "html": "vitamin given to every heavy drinker in detox to prevent and treat Wernicke encephalopathy, and part of refeeding care. 100 mg by mouth 3-4 times a day, or IM or IV; give before or with any glucose, never after.",
+   "source": "Boyd 7e Ch 31, p.1426; Lecture: SUD, slide 6; Boyd 7e Ch 32, p.1515; Lecture: Eating Disorders, slide 10; general knowledge; Unit 13"
+  },
+  {
+   "term": "Third-generation antipsychotic",
+   "names": [
+    "Third-generation antipsychotic"
+   ],
+   "html": "antipsychotic that stabilizes the dopamine system as both agonist and antagonist, such as aripiprazole.",
+   "source": "ATI ch 24, p.146"
+  },
+  {
+   "term": "Thought broadcasting",
+   "names": [
+    "Thought broadcasting"
+   ],
+   "html": "delusion that one's thoughts can be heard by others.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Thought insertion",
+   "names": [
+    "Thought insertion"
+   ],
+   "html": "delusion that other people's thoughts are being put into one's mind.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Thought stopping",
+   "names": [
+    "Thought stopping"
+   ],
+   "html": "when a negative thought or compulsion starts, the client says \"stop\" and substitutes a positive thought, later doing it silently.",
+   "source": "ATI ch 7, p.46"
+  },
+  {
+   "term": "Thought withdrawal",
+   "names": [
+    "Thought withdrawal"
+   ],
+   "html": "delusion that an outside force removes thoughts from one's mind.",
+   "source": "ATI ch 15, p.86"
+  },
+  {
+   "term": "Timeout",
+   "names": [
+    "Timeout"
+   ],
+   "html": "temporary break the client requests because the environment is too stimulating; unlike seclusion, it is client-initiated.",
+   "source": "ATI ch 2, p.18"
+  },
+  {
+   "term": "Tort",
+   "names": [
+    "Tort"
+   ],
+   "html": "civil wrong against a person or property for which money damages can be awarded. Intentional torts include false imprisonment, assault, battery and invasion of privacy; unintentional torts are negligence and malpractice.",
+   "source": "ATI ch 2, p.17, p.19, p.21"
+  },
+  {
+   "term": "Trazodone",
+   "names": [
+    "Trazodone"
+   ],
+   "html": "antidepressant that blocks serotonin receptors; sedating, so it is given at bedtime and helps SSRI-induced insomnia. Use caution in cardiac disease; priapism needs immediate care.",
+   "source": "ATI ch 22, p.132"
+  },
+  {
+   "term": "Triangulation",
+   "names": [
+    "Triangulation"
+   ],
+   "html": "drawing a third person into an unstable two-person relationship, such as a parent allying with a child against the other parent.",
+   "source": "ATI ch 8, p.51"
+  },
+  {
+   "term": "Vagus nerve stimulation (VNS)",
+   "names": [
+    "Vagus nerve stimulation",
+    "VNS"
+   ],
+   "html": "device implanted under the chest skin that stimulates the vagus nerve, for depression resistant to medication or ECT. It pulses about every 5 minutes, and the client can stop it with a magnet. Expect hoarseness, cough and voice changes; no seizure is induced.",
+   "source": "ATI ch 10, p.61"
+  },
+  {
+   "term": "Validation therapy",
+   "names": [
+    "Validation therapy"
+   ],
+   "html": "communicating with a disoriented older adult by respecting their feelings in the time or place that is real to them.",
+   "source": "ATI ch 7, p.46"
+  },
+  {
+   "term": "Valproate / Valproic acid",
+   "names": [
+    "Valproate",
+    "Valproic acid"
+   ],
+   "html": "antiepileptic mood stabilizer for mixed mania and rapid cycling. Level 50 to 120 mcg/mL; check LFTs (hepatotoxicity), platelets and amylase, and stop it for pancreatitis. Give with food; avoid in children under 2.",
+   "source": "ATI ch 23, p.139-140"
+  },
+  {
+   "term": "Varenicline",
+   "names": [
+    "Varenicline"
+   ],
+   "html": "nicotinic receptor partial agonist (general knowledge; ATI: agonist) for smoking cessation that cuts craving and withdrawal. Take after a meal; monitor BP and glucose in diabetes; report new depression, suicidal thoughts or chest pain. Banned for pilots, air traffic controllers and commercial drivers.",
+   "source": "Boyd 7e Ch 31, p.1433; ATI ch 26, p.163; Unit 13"
+  },
+  {
+   "term": "Vegetative findings / Vegetative signs",
+   "names": [
+    "Vegetative findings",
+    "Vegetative signs"
+   ],
+   "html": "changes in eating, bowel habits, sleep and sexual interest in depression.",
+   "source": "ATI ch 13, p.76"
+  },
+  {
+   "term": "Venlafaxine",
+   "names": [
+    "Venlafaxine"
+   ],
+   "html": "prototype SNRI for depression, panic and GAD. Monitor BP (hypertension), weight loss and sodium in older adults; watch for serotonin syndrome and suicidal thoughts. Never combine with MAOIs, and do not stop abruptly.",
+   "source": "ATI ch 21, p.124-125"
+  },
+  {
+   "term": "Vilazodone",
+   "names": [
+    "Vilazodone"
+   ],
+   "html": "antidepressant that blocks serotonin reuptake and partially stimulates serotonin receptors. Give with food; monitor sodium; report serotonin syndrome or NMS signs.",
+   "source": "ATI ch 22, p.133"
+  },
+  {
+   "term": "Water loading",
+   "names": [
+    "Water loading"
+   ],
+   "html": "drinking large amounts of water before a weigh-in to falsify weight; it can also lower sodium (general knowledge). Weigh in a gown after voiding on the same scale.",
+   "source": "Townsend ch 13; Saunders ch 67; Unit 15"
+  },
+  {
+   "term": "Wernicke-Korsakoff syndrome",
+   "names": [
+    "Wernicke-Korsakoff syndrome"
+   ],
+   "html": "brain damage from thiamine deficiency in chronic alcohol use: acute Wernicke encephalopathy (ataxia, confusion, abnormal eye movements) and chronic Korsakoff syndrome (memory loss with confabulation). Give thiamine now.",
+   "source": "Lecture: SUD, slide 6; Boyd 7e Ch 31, p.1423; Unit 13"
+  },
+  {
+   "term": "Worden's tasks of mourning / Worden",
+   "names": [
+    "Worden's tasks of mourning",
+    "Worden"
+   ],
+   "html": "four tasks: accept the reality of the loss, process the pain of grief, adjust to a world without the lost person, and find an enduring connection while starting a new life.",
+   "source": "ATI ch 27, p.170"
+  },
+  {
+   "term": "Xylazine",
+   "names": [
+    "Xylazine"
+   ],
+   "html": "veterinary sedative, not an opioid, often mixed with fentanyl. Naloxone does not reverse it but should still be given because fentanyl is usually present; it causes wounds and necrosis.",
+   "source": "Lecture: SUD, slide 14; Unit 13"
+  },
+  {
+   "term": "Y-BOCS (Yale-Brown Obsessive Compulsive Scale)",
+   "names": [
+    "Y-BOCS",
+    "Yale-Brown Obsessive Compulsive Scale"
+   ],
+   "html": "screening tool that rates the severity of obsessions and compulsions in OCD.",
+   "source": "ATI ch 11, p.66"
+  },
+  {
+   "term": "Ziprasidone",
+   "names": [
+    "Ziprasidone"
+   ],
+   "html": "second-generation antipsychotic that affects dopamine and serotonin, useful with comorbid depression and for aggression. Give with food; it prolongs QT (torsades), so avoid other QT-prolonging drugs.",
+   "source": "ATI ch 24, p.147-148; ATI ch 31, p.190"
   }
  ]
 }
