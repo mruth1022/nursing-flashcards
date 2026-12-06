@@ -1437,8 +1437,8 @@
     },
     {
      "id": "f3353ebcc1",
-     "prompt": "Hallucinogens, PCP/Acid",
-     "promptHtml": "<p><b>Hallucinogens, PCP/Acid</b></p>",
+     "prompt": "Hallucinogens, PCP",
+     "promptHtml": "<p><b>Hallucinogens, PCP</b></p>",
      "answerHtml": "<p>Intoxication S&amp;S</p><ul class=\"l0\"><li>Hallucinogens → Distorted perception; </li><li>PCP → detachment, ataxia</li></ul><p>Overdose S&amp;S</p><ul class=\"l0\"><li>Hallucinogens → Panic, psychosis, aggression; </li><li>PCP → adrenergic crisis</li></ul><p><mark style=\"background-color:#ffff00\">Withdrawal </mark></p><ul class=\"l0\"><li><span style=\"color:#ff0000\">No S&amp;S</span> </li><li>Flashbacks/HPPD can recur later</li></ul><p><mark style=\"background-color:#00ff00\">Care for acute hallucinogen intoxication:</mark> </p><ul class=\"l0\"><li>reduce stimuli, </li><li>safe space, </li><li>short clear instructions in a firm, nonthreatening tone.</li></ul>"
     },
     {
@@ -1626,7 +1626,7 @@
  ],
  "key": "1je_8PzFxfGViw0Lg7X_jPIwC-Zd4oYwl3lVx4OycvcA",
  "sourceDocId": "1je_8PzFxfGViw0Lg7X_jPIwC-Zd4oYwl3lVx4OycvcA",
- "rev": 2,
+ "rev": 3,
  "editedInApp": true,
- "editedAt": "2026-12-06T21:38:19Z"
+ "editedAt": "2026-12-06T21:58:10Z"
 }
