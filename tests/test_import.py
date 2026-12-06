@@ -265,6 +265,39 @@ class HeadingAboveTableTests(unittest.TestCase):
         ])
 
 
+HEADER_WORD_HEADING_DOC = """
+<html><body>
+<table><tbody>
+<tr><td><h1>Ethics</h1></td><td></td></tr>
+<tr><td><h2>Ethics</h2></td><td></td></tr>
+<tr><td>Autonomy</td><td>Self-determination</td></tr>
+</tbody></table>
+<table><tbody>
+<tr><td><h1>Definitions</h1></td><td></td></tr>
+<tr><td><h2>Definitions</h2></td><td></td></tr>
+<tr><td>Capacity</td><td>Ability to decide</td></tr>
+</tbody></table>
+<table><tbody>
+<tr><td>Term</td><td>Definition</td></tr>
+<tr><td>Tort</td><td>Civil wrong</td></tr>
+</tbody></table>
+</body></html>
+"""
+
+
+class HeaderWordHeadingTests(unittest.TestCase):
+    def test_heading_row_with_header_word_is_kept_but_plain_header_row_is_skipped(self):
+        # The app's HTML export puts each unit's H1 in the table's first row; "Definitions" must not be
+        # mistaken for a column header, or the unit is lost on re-import. A plain "Term | Definition" row still is.
+        deck, _ = import_doc.extract(HEADER_WORD_HEADING_DOC)
+        got = [(s.get("group"), s["name"], [c["prompt"] for c in s["cards"]]) for s in deck["sections"]]
+        self.assertEqual(got, [
+            ("Ethics", "Ethics", ["Autonomy"]),
+            ("Definitions", "Definitions", ["Capacity"]),
+            (None, "Part 3", ["Tort"]),
+        ])
+
+
 def read_tests(decks_dir):
     """[(index entry, deck file)] in index order."""
     idx = json.loads((Path(decks_dir) / "index.json").read_text())

@@ -483,7 +483,10 @@ def extract(html_text: str, header_mode: str = "auto", img_dir: Path | None = No
             texts = [c.plain_text() for c in cells]
             if first:
                 first = False
-                skip = (header_mode == "skip") or (header_mode == "auto" and _looks_like_header_row(texts))
+                # A heading-styled row is a unit/section label (e.g. "Definitions", "Practice Questions"),
+                # never a column-header row, even when its text contains a header word.
+                skip = (header_mode == "skip") or (
+                    header_mode == "auto" and heading_level(cells[0]) is None and _looks_like_header_row(texts))
                 if skip:
                     continue
             if len(cells) < 2:
