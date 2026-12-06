@@ -1541,7 +1541,7 @@
      "id": "3c29c48210",
      "prompt": "“The Pt says they can read the nurse’s mind & speaks in odd metaphors”",
      "promptHtml": "<p>“The Pt says they can read the nurse’s mind &amp; speaks in odd metaphors”</p>",
-     "answerHtml": "<p><mark style=\"background-color:#ffff00\"><b>S</b></mark><mark style=\"background-color:#ffff00\">hizotypal</mark></p><ul class=\"l0\"><li>Typal → <span style=\"color:#ff00ff\">Type </span>of schizophrenia</li><li>Cluster A</li></ul><p>Core Characteristics </p><ul class=\"l0\"><li><b>Magical </b>thinking, <b>odd </b>beliefs</li><li><b>Eccentric </b>behaviors &amp; dress</li></ul><ul class=\"l1\"><li>Wearing something NOT normal</li></ul><ul class=\"l0\"><li><span style=\"color:#ff0000\">Interpersonal </span>discomfort</li></ul><p>Defense Mechanisms </p><ul class=\"l0\"><li><b>Fantasy</b></li></ul><p><mark style=\"background-color:#00ff00\">Communication</mark></p><ul class=\"l0\"><li>Respect need for <b>isolation</b></li><li><span style=\"color:#ff0000\">Avoid challenging</span> odd beliefs</li><li><mark style=\"background-color:#00ff00\">Promote</mark> reality, orientation <b>gently</b></li></ul><p>What NOT to do</p><ul class=\"l0\"><li><span style=\"color:#ff0000\">Don’t ridicule </span>bizarre thoughts</li></ul><p>Risks/Complications</p><ul class=\"l0\"><li>Can progress towards <span style=\"color:#ff0000\">schizophrenia</span></li></ul><p><mark style=\"background-color:#00ffff\">Treatment</mark></p><ul class=\"l0\"><li><mark style=\"background-color:#00ffff\">Antipsychotics</mark> to treat <span style=\"color:#ff0000\">paranoia</span></li><li>Psychosocial <b>functioning </b>&amp; quality of <b>life</b></li></ul>"
+     "answerHtml": "<p><mark style=\"background-color:#ffff00\"><b>S</b>chiz</mark><mark style=\"background-color:#ffff00\">otypal</mark></p><ul class=\"l0\"><li>Typal → <span style=\"color:#ff00ff\">Type </span>of schizophrenia</li><li>Cluster A</li></ul><p>Core Characteristics </p><ul class=\"l0\"><li><b>Magical </b>thinking, <b>odd </b>beliefs</li><li><b>Eccentric </b>behaviors &amp; dress</li></ul><ul class=\"l1\"><li>Wearing something NOT normal</li></ul><ul class=\"l0\"><li><span style=\"color:#ff0000\">Interpersonal </span>discomfort</li></ul><p>Defense Mechanisms </p><ul class=\"l0\"><li><b>Fantasy</b></li></ul><p><mark style=\"background-color:#00ff00\">Communication</mark></p><ul class=\"l0\"><li>Respect need for <b>isolation</b></li><li><span style=\"color:#ff0000\">Avoid challenging</span> odd beliefs</li><li><mark style=\"background-color:#00ff00\">Promote</mark> reality, orientation <b>gently</b></li></ul><p>What NOT to do</p><ul class=\"l0\"><li><span style=\"color:#ff0000\">Don’t ridicule </span>bizarre thoughts</li></ul><p>Risks/Complications</p><ul class=\"l0\"><li>Can progress towards <span style=\"color:#ff0000\">schizophrenia</span></li></ul><p><mark style=\"background-color:#00ffff\">Treatment</mark></p><ul class=\"l0\"><li><mark style=\"background-color:#00ffff\">Antipsychotics</mark> to treat <span style=\"color:#ff0000\">paranoia</span></li><li>Psychosocial <b>functioning </b>&amp; quality of <b>life</b></li></ul>"
     },
     {
      "id": "4ce842aad4",
@@ -1626,5 +1626,7 @@
  ],
  "key": "1je_8PzFxfGViw0Lg7X_jPIwC-Zd4oYwl3lVx4OycvcA",
  "sourceDocId": "1je_8PzFxfGViw0Lg7X_jPIwC-Zd4oYwl3lVx4OycvcA",
- "rev": 1
+ "rev": 2,
+ "editedInApp": true,
+ "editedAt": "2026-12-06T21:38:19Z"
 }
